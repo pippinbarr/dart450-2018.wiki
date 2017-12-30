@@ -21,7 +21,7 @@ www.pippinbarr.com
 ### Research/creation
 
 * Main practice is making [experimental videogames](http://www.pippinbarr.com/games/)
-  * Currently: *TANKS!ES* and *Chogue*
+  * Currently: *[TANKS!ES](https://github.com/pippinbarr/tankses)* and *Chogue*
   * Recently: *[Sibilant Snakelikes](https://pippinbarr.github.io/sibilant-snakelikes/)* and *[It is as if you were doing work](https://pippinbarr.github.io/itisasifyouweredoingwork/)*
 * Write about games on my [blog](https://www.pippinbarr.com/category/words/) and for various publications
 * Use my twitter account ([@pippinbarr](http://www.twitter.com/pippinbarr/)) as a venue for micro-form poetry ([about videogames](https://twitter.com/search?q=pippinbarr%20GAME%20IDEA&src=typd)) and drawings ([of museums lately](https://twitter.com/search?q=pippinbarr%20museum&src=typd))

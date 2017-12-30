@@ -3,7 +3,7 @@
 #### Discussion
 * [[People]]
 * This Wiki
-* [[Course Outline]] and [[Class Schedule]]
+* [[Course Outline]] and [[Course Schedule]]
 * "[[Web Intervention]]"
 
 #### Technical

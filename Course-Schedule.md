@@ -172,8 +172,8 @@ Algorithm culture, automated culture
 Time, speed, efficiency
 
 #### Technical
-* [ScrollMagic](http://scrollmagic.io/)
-* [TweenMax](https://greensock.com/tweenmax)
+* [Animate on Scroll](https://github.com/michalsnik/aos)
+* [ScrollReveal](https://github.com/jlmakes/scrollreveal)
 * Requests
 
 #### References

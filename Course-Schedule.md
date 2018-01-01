@@ -52,7 +52,7 @@ Web aesthetics, Internet Ugly
 * A mention of arrays
 
 #### References
-* Douglas, Nick (2014). *[It’s Supposed to Look Like Shit](http://reserves.concordia.ca/ares/ares.dll/plink?14EEF07E)*. Journal of Visual Culture, 13:3.
+* Douglas, Nick (2014). *[It’s Supposed to Look Like Shit](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56629)*. Journal of Visual Culture, 13:3.
 
 ---
 
@@ -70,8 +70,8 @@ Playfulness, productivity and work interfaces
 * setTimeout() for delays
 
 #### References
-* Gaver, Bill (2009). [Designing for Homo Ludens (Still)](http://0-link.springer.com.mercury.concordia.ca/book/10.1007%2F978-1-84800-350-7). In Thomas Binder, Jonas Löwgren, Lone Malmborg, Eds. *(Re)Searching The Digital Bauhaus*
-* Gaver, Bill (2003). *[Ambiguity as a Resource for Design](http://reserves.concordia.ca/ares/ares.dll/plink?14EEF07D)*. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems.
+* Gaver, Bill (2009). [Designing for Homo Ludens (Still)](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56625). In Thomas Binder, Jonas Löwgren, Lone Malmborg, Eds. *(Re)Searching The Digital Bauhaus*
+* Gaver, Bill (2003). *[Ambiguity as a Resource for Design](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56633)*. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems.
 
 ---
 
@@ -89,7 +89,7 @@ Abusive design, dialogic design, game design
 * blast.js and lettering.js for typography
 
 #### References
-* Wilson, Douglas and Sicart, Miguel (2010). *[Now It's Personal: On Abusive Game Design](http://reserves.concordia.ca/ares/ares.dll/plink?138AD248)*. In Proceedings of FuturePlay 2010.
+* Wilson, Douglas and Sicart, Miguel (2010). *[Now It's Personal: On Abusive Game Design](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56631)*. In Proceedings of FuturePlay 2010.
 
 ---
 
@@ -107,9 +107,9 @@ Counter-functional things, doing the "wrong" thing in interesting ways
 * Reviewing debugging (introducing the debugger)
 
 #### References
-* Pierce, James and Paulos, Eric (2014). *[Counterfunctional Things](http://reserves.concordia.ca/ares/ares.dll/plink?14EEF07C)*. Proceedings of the 2014 conference on Designing interactive systems.
-* Dunne, Anthony (1999). [The Post-Optimal Object](http://reserves.concordia.ca/ares/ares.dll/plink?138ACF46). *Hertzian Tales*. MIT Press.
-* Dunne, Anthony (1999). [(In)Human Factors](http://reserves.concordia.ca/ares/ares.dll/plink?138ACFA4). *Hertzian Tales*. MIT Press.
+* Pierce, James and Paulos, Eric (2014). *[Counterfunctional Things](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56632)*. Proceedings of the 2014 conference on Designing interactive systems.
+* Dunne, Anthony (1999). [The Post-Optimal Object](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56628). *Hertzian Tales*. MIT Press.
+* Dunne, Anthony (1999). [(In)Human Factors](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56627). *Hertzian Tales*. MIT Press.
 
 ---
 
@@ -131,7 +131,7 @@ Adversarial design, politics in interactivity
 
 #### References
 * Disalvo, Carl (2012). Chapter 1: Design and Agonism. In *[Adversarial Design](http://0-lib.myilibrary.com.mercury.concordia.ca/?id=359432)*. MIT Press.
-* Auger, James (2013). [Speculative Design: Crafting the Speculation](http://reserves.concordia.ca/ares/ares.dll/plink?14EEF080). *Digital Creativity*, 24(1).
+* Auger, James (2013). [Speculative Design: Crafting the Speculation](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56626). *Digital Creativity*, 24(1).
 
 ---
 
@@ -177,7 +177,7 @@ Time, speed, efficiency
 * Requests
 
 #### References
-* Lars Hallnas and Jonas Redstrom (2001). [Slow Technology: Designing for Reflection](http://reserves.concordia.ca/ares/ares.dll/plink?14EEF07F). *Personal and Ubiquitous Computing* archive, Volume 5 Issue 3. 
+* Lars Hallnas and Jonas Redstrom (2001). [Slow Technology: Designing for Reflection](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56630). *Personal and Ubiquitous Computing* archive, Volume 5 Issue 3. 
 
 
 ---

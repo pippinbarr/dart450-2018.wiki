@@ -9,8 +9,8 @@
 #### Technical
 * Setting up basic web projects (remember HTML/CSS?)
 * Working with Atom and Live Server
-* Setting up and using Git, GitHub and GitHub Desktop
-* Working with GitHub Pages
+* Setting up and using [Git](https://hackernoon.com/understanding-git-fcffd87c15a3), [GitHub](http://www.github.com/) and [GitHub Desktop](https://desktop.github.com/)
+* Working with [GitHub Pages](https://pages.github.com/)
 
 #### [[Exercise 01 - Getting Started]]
 * Setting up a class repository
@@ -24,7 +24,7 @@
 My Boyfriend Came Back from the War, the early internet, HTML, CSS, JavaScript, hypertexts, expressive webpages
 
 #### Technical
-* Introducing jQuery and JavaScript Libraries
+* Introducing [jQuery](http://jquery.com/) and JavaScript Libraries
 * Basic interactive events in jQuery
 * Minimalist debugging with the Console
 * Functions for organisation
@@ -48,7 +48,7 @@ Web aesthetics, Internet Ugly
 * Variables and the basic types of values
 * jQuery values
 * Basic JavaScript objects
-* localStorage to remember information between browsing sessions
+* [localStorage](https://www.w3schools.com/html/html5_webstorage.asp) to remember information between browsing sessions
 * A mention of arrays
 
 #### References
@@ -65,9 +65,9 @@ Playfulness, productivity and work interfaces
 * Conditionals
 * jQuery events again
 * Checking input (which key? where's the mouse?)
-* The Date object for checking time
-* Math.random() for random and probabilistic behaviour
-* setTimeout() for delays
+* The [Date](https://www.w3schools.com/jsref/jsref_obj_date.asp) object for checking time
+* [Math.random()](https://www.w3schools.com/jsref/jsref_random.asp) for random and probabilistic behaviour
+* [setTimeout()](https://www.w3schools.com/jsref/met_win_settimeout.asp) for delays
 
 #### References
 * Gaver, Bill (2009). [Designing for Homo Ludens (Still)](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56625). In Thomas Binder, Jonas Löwgren, Lone Malmborg, Eds. *(Re)Searching The Digital Bauhaus*
@@ -83,10 +83,10 @@ Abusive design, dialogic design, game design
 #### Technical
 * Loops and repetition
 * for and while loops in JavaScript
-* .each() loops in jQuery
+* [.each()](http://api.jquery.com/jquery.each/) loops in jQuery
 * for loops and arrays
-* setInterval() and requestAnimationFrame() for loops in time = animation
-* blast.js and lettering.js for typography
+* [setInterval()](https://www.w3schools.com/jsref/met_win_setinterval.asp) and requestAnimationFrame(https://developer.mozilla.org/en-US/docs/Web/API/window/requestAnimationFrame) for loops in time = animation
+* [blast.js](http://velocityjs.org/blast/) and [lettering.js](http://letteringjs.com/) for typography
 
 #### References
 * Wilson, Douglas and Sicart, Miguel (2010). *[Now It's Personal: On Abusive Game Design](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56631)*. In Proceedings of FuturePlay 2010.
@@ -125,9 +125,9 @@ Adversarial design, politics in interactivity
 
 #### Technical
 * Introduction to libraries
-* annyang!
-* ResponsiveVoice
-* JavaScript Audio
+* [annyang!](https://www.talater.com/annyang/)
+* [ResponsiveVoice](https://responsivevoice.org/)
+* Simple JavaScript Audio
 
 #### References
 * Disalvo, Carl (2012). Chapter 1: Design and Agonism. In *[Adversarial Design](http://0-lib.myilibrary.com.mercury.concordia.ca/?id=359432)*. MIT Press.
@@ -144,9 +144,9 @@ Adversarial design, politics in interactivity
 * Class critique
 
 #### Technical
-* Gibber.js
-* Flocking.js
-* Microphone input
+* [Gibber.js](http://charlie-roberts.com/gibber/)
+* [Flocking.js](http://flockingjs.org/)
+* [Microphone input](https://ourcodeworld.com/articles/read/413/how-to-create-a-volume-meter-measure-the-sound-level-in-the-browser-with-javascript)
 
 ---
 
@@ -156,7 +156,7 @@ Adversarial design, politics in interactivity
 Algorithm culture, automated culture
 
 #### Technical
-* jQuery UI
+* [jQuery UI](http://jqueryui.com/)
 * Requests
 
 #### References
@@ -172,8 +172,8 @@ Algorithm culture, automated culture
 Time, speed, efficiency
 
 #### Technical
-* ScrollMagic
-* TweenMax
+* [ScrollMagic](http://scrollmagic.io/)
+* [TweenMax](https://greensock.com/tweenmax)
 * Requests
 
 #### References
@@ -185,7 +185,7 @@ Time, speed, efficiency
 ## Week 11 – Tuesday, 27 March 2018
 
 #### Technical
-* tracking.js
+* [tracking.js](https://trackingjs.com/)
 * Requests
 * [[Final Project]] support
 

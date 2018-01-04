@@ -8,9 +8,9 @@
 
 #### Technical
 * Setting up basic web projects (remember HTML/CSS?)
-* Working with Atom and Live Server
-* Setting up and using [Git](https://hackernoon.com/understanding-git-fcffd87c15a3), [GitHub](http://www.github.com/) and [GitHub Desktop](https://desktop.github.com/)
-* Working with [GitHub Pages](https://pages.github.com/)
+* [[Pippin's Introduction to Web Projects with Atom]]
+* Setting up and using [Git](https://hackernoon.com/understanding-git-fcffd87c15a3), [GitHub](http://www.github.com/) and [GitHub Desktop](https://desktop.github.com/) (see: [[Pippin's Introduction to Git and GitHub Desktop]])
+* Working with [GitHub Pages](https://pages.github.com/) (see: [[Pippin's Introduction to GitHub Pages]])
 
 #### [[Exercise 01 - Getting Started]]
 * Setting up a class repository

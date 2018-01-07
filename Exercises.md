@@ -1,0 +1,18 @@
+## [[Exercise 01]] - Remembering HTML/CSS
+
+__Assigned__: 9 January 2018  
+__Due__: 16 January 2018, 11:59PM 
+
+## Exercise 02
+
+## Exercise 03
+
+## Exercise 04
+
+## Exercise 05
+
+## Exercise 06
+
+## Exercise 07
+
+## Exercise 08

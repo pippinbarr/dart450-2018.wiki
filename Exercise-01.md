@@ -1,3 +1,9 @@
+# Admin
+
+__Assigned__: 9 January 2018, in class  
+__Due__: 16 January 2018, 11:59PM  
+__Value__: 2.5% of final grade
+
 # Brief
 
 For our first week's exercise we will just focus on remembering that HTML and CSS exist and can be used to structure and style web pages. You should:

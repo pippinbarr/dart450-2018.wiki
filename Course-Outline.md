@@ -71,7 +71,7 @@ Additionally, students will _use_ GitHub (or equivalent code repository) to save
 ## Assignments and evaluation
 
 * Exercises (20%)
-    * 10 pass/fail exercises worth 2% each
+    * 8 pass/fail exercises worth 2.5% each
     * Assigned weekly, due at 11:59PM on the following Monday
 * Project 1 (10%)
    * Implementation

@@ -11,6 +11,7 @@ For our first week's exercise we will just focus on remembering that HTML and CS
   - Your name (styled in an interesting way with CSS)
   - At least one image
   - At least one CSS animation
+1. _Submit_ your exercise by providing a link to the website as hosted on GitHub Pages and a link to the exercise folder in your repository in the __submissions__ section at the bottom of this page.
 
 Remember to use atom-live-server in Atom while you work to view the effects of your changes to the HTML and CSS (`Packages > atom-live-server > Start server`).
 
@@ -28,3 +29,11 @@ Exercises are graded as either
 
 * __Fail__: Non submission, not-functional, or unacceptably minimal effort
 * __Pass__: Genuine engagement with the concept of the exercise, effort made to use the technology creatively
+
+# Submissions
+
+### Jane McExample (Example submission)
+- Exercise website: http://janemcexample.github.io/dart450/exercises/exercise01/
+  - (Note that for Pages links the username is at the _start_ of the website address, then the full path to the website)
+- Exercise source: https://github.com/janemcexample/dart450/tree/master/exercises/exercise01/
+  - (Note for repository links the username is _after_ the website address, you can just navigate to the correct folder in your repository and cut and paste the link here!)

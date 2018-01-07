@@ -12,9 +12,10 @@
 * Setting up and using [Git](https://hackernoon.com/understanding-git-fcffd87c15a3), [GitHub](http://www.github.com/) and [GitHub Desktop](https://desktop.github.com/) (see: [[Pippin's Introduction to Git and GitHub Desktop]])
 * Working with [GitHub Pages](https://pages.github.com/) (see: [[Pippin's Introduction to GitHub Pages]])
 
-#### [[Exercise 01 - Getting Started]]
+#### [[Exercise 01]] - Remembering HTML/CSS
 * Setting up a class repository
 * Creating a webpage
+* Using Git
 
 ---
 

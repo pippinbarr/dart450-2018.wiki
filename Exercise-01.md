@@ -1,0 +1,30 @@
+# Brief
+
+For our first week's exercise we will just focus on remembering that HTML and CSS exist and can be used to structure and style web pages. You should:
+
+1. Create your `dart450` repository on GitHub and clone it to your local computer (see: [[Pippin's Introduction to Git and GitHub Desktop]])
+1. Set your `dart450` repository to use GitHub Pages (see: [[Pippin's Introduction to GitHub Pages]])
+1. Create an `exercises` folder in your repository
+1. Create a `exercise01` folder inside the `exercises` folder
+1. Create a simple but interesting-looking website that includes an `index.html`, a `css` folder, and a `style.css` in `exercise01`
+1. Your website should include:
+  - Your name (styled in an interesting way with CSS)
+  - At least one image
+  - At least one CSS animation
+
+Remember to use atom-live-server in Atom while you work to view the effects of your changes to the HTML and CSS (`Packages > atom-live-server > Start server`).
+
+As you work on your exercise, practice using GitHub Desktop to _commit_ and _push_ your work so that it is updated on the cloud on github.com. Remember to commit especially whenever you do a specific and meaningful block of work, like a first draft of the CSS, or getting a specific animation working on the page.
+
+# Template
+
+[exercise01_template.zip](https://github.com/pippinbarr/dart450-2018/blob/master/exercises/exercise01/exercise01_template.zip)
+
+# Grading
+
+Exercises are not meant to be exhausting or stressful, but rather a chance to play with the technical and expressive possibilities of the programming learned in class.
+
+Exercises are graded as either
+
+* __Fail__: Non submission, not-functional, or unacceptably minimal effort
+* __Pass__: Genuine engagement with the concept of the exercise, effort made to use the technology creatively

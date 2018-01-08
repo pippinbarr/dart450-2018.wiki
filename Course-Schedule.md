@@ -167,7 +167,11 @@ Algorithm culture, automated culture
 
 ---
 
-## Week 10 – Tuesday, 20 March 2018
+## Pippin is at the Game Developer's Conference 2018 from Monday, 19 March to Friday 23 March, so there is no class this week. We will have a make-up class.
+
+---
+
+## Week 10 – Tuesday, 27 March 2018
 
 #### Discussion
 Time, speed, efficiency
@@ -183,7 +187,7 @@ Time, speed, efficiency
 
 ---
 
-## Week 11 – Tuesday, 27 March 2018
+## Week 11 – Tuesday, 3 April 2018
 
 #### Technical
 * [tracking.js](https://trackingjs.com/)
@@ -192,7 +196,7 @@ Time, speed, efficiency
 
 ---
 
-## Week 12 – Tuesday, 3 April 2018
+## Week 12 – Tuesday, 10 April 2018
 
 #### Technical
 * Requests
@@ -200,7 +204,7 @@ Time, speed, efficiency
 
 ---
 
-## Week 13 – Tuesday, 10 April 2018
+## Week 13 – Tuesday, 17 April 2018 (Make up class)
 
 ## [[Final Project]] Presentation is due today
 

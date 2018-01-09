@@ -12,7 +12,7 @@ For our first week's exercise we will just focus on remembering that HTML and CS
 1. Set your `dart450` repository to use GitHub Pages (see: [[Pippin's Introduction to GitHub Pages]])
 1. Create an `exercises` folder in your repository
 1. Create a `exercise01` folder inside the `exercises` folder
-1. Create a simple but interesting-looking website that includes an `index.html`, a `css` folder, and a `style.css` in `exercise01`
+1. Create a simple but interesting-looking website that includes an `index.html`, a `css` folder, and a `style.css` in `exercise01` (You can use the [template](#template) for these files if you don't want to start from completely nothing.)
 1. Your website should include:
   - Your name (styled in an interesting way with CSS)
   - At least one image

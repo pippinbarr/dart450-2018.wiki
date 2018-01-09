@@ -51,3 +51,7 @@ Exercises are graded as either
 ### Emilie Brunet
 - Exercise website: https://emilielbrunet.github.io/dart450/Exercises/exercise01/
 - Exercise source: https://github.com/emilielbrunet/dart450/tree/master/Exercises/exercise01
+
+### Gavin Park 
+- Exercise website: https://gavinpark.github.io/dart450/exercises/exercise01/
+- Exercise source: https://github.com/gavinpark/dart450/tree/master/Exercises/exercise01

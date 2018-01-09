@@ -4,9 +4,9 @@
 - This wiki
 - Reviewing the [[Course Outline]]
 - Reviewing the [[Course Schedule]] (here we are!)
-* Meeting the [[People]]
-* "[[Web Intervention]]"?
-* Last year's final projects
+- Meeting the [[People]]
+- "[[Web Intervention]]"?
+- Last year's final projects
 
 #### Technical
 * The [[Resources]] page

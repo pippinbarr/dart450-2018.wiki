@@ -1,3 +1,4 @@
+- [[Home]]
 - [[Course Outline]]
 - [[Course Schedule]]
 - [[People]]

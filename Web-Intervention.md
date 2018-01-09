@@ -13,7 +13,7 @@ We will express this idea of web intervention by **exploring alternative forms o
 
 ## Examples of existing web interventions?
 
-*Do we know any examples of already existing web interventions according to our approach?*
+*Do we know any examples of already existing web interventions according to our approach? Add to this list over the course!*
 
 * [Reversible Destiny](http://www.reversibledestiny.org) (physics-based website layout)
 * [FORM](http://archive.rhizome.org/artbase/48528/index1.html) (abstract visual use of HTML elements)

@@ -6,7 +6,7 @@ __Value__: 2.5% of final grade
 
 # Brief
 
-For our first week's exercise we will just focus on remembering that HTML and CSS exist and can be used to structure and style web pages. You should:
+For our first week's exercise we will just focus on remembering that HTML and CSS exist and can be used to structure and style web pages. While we do that, we'll be getting used to Atom, atom-live-server, GitHub, and GitHub Pages. You should:
 
 1. Create your `dart450` repository on GitHub and clone it to your local computer (see: [[Pippin's Introduction to Git and GitHub Desktop]])
 1. Set your `dart450` repository to use GitHub Pages (see: [[Pippin's Introduction to GitHub Pages]])

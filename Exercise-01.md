@@ -21,7 +21,7 @@ For our first week's exercise we will just focus on remembering that HTML and CS
 
 Remember to use atom-live-server in Atom while you work to view the effects of your changes to the HTML and CSS (`Packages > atom-live-server > Start server`). (See: [[Pippin's Introduction to Web Projects with Atom]])
 
-As you work on your exercise, practice using GitHub Desktop to _commit_ and _push_ your work so that it is updated on the cloud on github.com. Remember to commit especially whenever you do a specific and meaningful block of work, like a first draft of the CSS, or getting a specific animation working on the page. (See: [[Pippin's Introduction to Git and GitHub Desktop])
+As you work on your exercise, practice using GitHub Desktop to _commit_ and _push_ your work so that it is updated on the cloud on github.com. Remember to commit especially whenever you do a specific and meaningful block of work, like a first draft of the CSS, or getting a specific animation working on the page. (See: [[Pippin's Introduction to Git and GitHub Desktop]])
 
 # Template
 

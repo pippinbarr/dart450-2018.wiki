@@ -55,3 +55,7 @@ Exercises are graded as either
 ### Gavin Park 
 - Exercise website: https://gavinpark.github.io/dart450/exercises/exercise01/
 - Exercise source: https://github.com/gavinpark/dart450/tree/master/exercises/exercise01
+
+### Victor Le 
+- Exercise website: https://victordhb.github.io/dart450/exercises/exercise01/
+- Exercise source: https://github.com/victordhb/dart450/tree/master/exercises/exercise01

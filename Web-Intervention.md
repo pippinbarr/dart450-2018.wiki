@@ -19,3 +19,4 @@ We will express this idea of web intervention by **exploring alternative forms o
 * [FORM](http://archive.rhizome.org/artbase/48528/index1.html) (abstract visual use of HTML elements)
 * [Rube Goldberg HTML Form](http://sebastianlyserena.dk/) (HTML form elements as Rube Goldberg device)
 * [n10as](http://n10.as/) (personalisable internet radio website)
+* [Permanent Redirect](https://permanent-redirect.xyz/pages/1515512642) (Art that moves to a new URL every time you view it)

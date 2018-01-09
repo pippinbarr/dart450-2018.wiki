@@ -59,3 +59,7 @@ Exercises are graded as either
 ### Victor Le 
 - Exercise website: https://victordhb.github.io/dart450/exercises/exercise01/
 - Exercise source: https://github.com/victordhb/dart450/tree/master/exercises/exercise01
+
+### Kevin Lam
+- Exercise website: https://kevglam.github.io/dart450/exercises/exercise01/
+- Exercise source: https://github.com/kevglam/dart450/tree/master/exercises/exercise01

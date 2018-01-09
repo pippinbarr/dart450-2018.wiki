@@ -1,1 +1,1 @@
-[[Course Outline]] | [[Course Schedule]] | [[People]] | [[Exercises]] | [[Projects]] | [[Resources]]
+[[Home]] | [[Course Outline]] | [[Course Schedule]] | [[People]] | [[Exercises]] | [[Projects]] | [[Resources]]

@@ -16,4 +16,4 @@ http://joe.github.io/dart450/exercises/exercise01/
 
 (Assuming you have an `exercises/` folder in your repository, and in that there is an `exercise01/` folder, and inside that there is the website for the exercise, including `index.html`.)
 
-This website will be updated with your local changes whenever you *sync* your local repository to the remote by clicking "Sync". (It might take a couple of minutes to update, potentially, so it's still better to check your work while developing by using `atom-live-server`.)
+This website lives on the GitHub servers, so it will only be updated with your local changes whenever you *push* your local repository to the remote repository by clicking `Push to origin` in GitHub Desktop. (It might take a couple of minutes to update, potentially.)

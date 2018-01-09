@@ -37,7 +37,7 @@ Generally speaking, the easiest way to work with Atom is to open the main folder
 
 To open a folder in Atom you can either drag the folder onto its icon (at least in Mac OS), or you can go to File > Open and select the _folder_ you want to open before clicking the Open button.
 
-From there it's pretty much just a text editor! You type things and they appear in the window!
+From there it's pretty much just a text editor! You type things and they appear in the window! In our case, those things will be HTML, CSS, and JavaScript.
 
 
 ## Local server

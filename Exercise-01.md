@@ -43,3 +43,7 @@ Exercises are graded as either
   - (Note that for Pages links the username is at the _start_ of the website address, then the full path to the website)
 - Exercise source: https://github.com/janemcexample/dart450/tree/master/exercises/exercise01/
   - (Note for repository links the username is _after_ the website address, you can just navigate to the correct folder in your repository and cut and paste the link here!)
+
+### Marc-Olivier Lamothe
+- Exercice website: https://marcolamothe.github.io/dart450/exercices/exercice01/
+- Exercice source https://github.com/marcolamothe/dart450/tree/master/exercices/exercice01

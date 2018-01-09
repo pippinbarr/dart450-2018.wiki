@@ -42,12 +42,12 @@ In this course we will work out of a single repository (folder) called `dart450`
 
 1. Go to [github.com](http://www.github.com/)
 1. Log in if you need to
-1. Click on 'Start a project' at the top to go to the [Create a new repository](https://github.com/new) page
+1. Click on `Start a project` at the top to go to the [Create a new repository](https://github.com/new) page
 1. Call it `dart450`. Note that Git repositories usually have names in lowercase.
 1. Add a description to the repository (something like "Pippin Barr's repository for DART 450 in Winter 2018" would do, except using your own name.)
-1. Make sure your repository is set to be *Public* as we will make our work openly in this class
+1. Make sure your repository is set to be __Public__ as we will make our work openly in this class
 1. Tick the "Initialize this repository with a README" box, we'll write in the README soon
-1. Click "Create repository"
+1. Click `Create repository`
 1. You just made a Git repository on GitHub!
 
 Note that this repository currently lives in the "cloud" on github.com. It isn't on your computer yet. That's our next step.
@@ -58,24 +58,24 @@ In Git, when you make a local (on your own computer) version of a remote (online
 
 1. Make sure you are logged in to github.com
 1. Go to your repository on github.com. It will be at the address "http://www.github.com/yourusername/dart450". Or you can just got to [github.com](https://www.github.com/) and go to "Your repositories" at the lower right and click on the `dart450` repository.
-1. Click on the green "Clone or download" button and select "Open in desktop". This will:
+1. Click on the green `Clone or download` button and select `Open in desktop`. This will:
  1. Download all the files in the repository to your computer
  1. Open GitHub Desktop if it isn't already Open
  1. Ask you where you want to save the repository on your computer
-1. Save the repository anywhere on the computer that suits you. This will:
+1. Save the repository anywhere on the computer that suits you. The Desktop is a pretty reasonable place. This will:
  * Create a folder called `dart450` in the location you specified
  * Add this repository/folder to your GitHub Desktop setup - you'll probably see an empty "History" tab to start with
 
-Now you have your DART450 repository on your computer (as well as in the cloud at github.com)! You're ready to actually do work!
+Now you have your `dart450` repository on your computer (as well as in the cloud at github.com)! You're ready to actually do work!
 
 ### Important note for CDA computers
 
 Because the CDA computers erase all local files every night, your local repository will most likely be _deleted_ wherever your saved it on the computer. This is fine, but requires you to remember two things:
 
-* Make absolutely sure you commit and sync your changes to the remote repository before you finish work for the day (see below)
-* When you start work on a CDA computer next time, you will need to follow the steps for authenticating GitHub Desktop and cloning the repository again. That is, following the instructions for login in GitHub Desktop and then clicking the green "Clone or download" button on github.com, saving the folder somewhere, etc. Don't worry, the changes you synced previously will all be there.
+* Make absolutely sure you __commit and push__ your changes to the remote repository before you finish work for the day (see below)
+* When you start work on a CDA computer next time, you will need to follow the steps for authenticating GitHub Desktop and cloning the repository again. Now that you've created a repository, this will mean: logging into GitHub Desktop again, choosing `File > Clone Repository` choosing your `dart450` repository from the list in the GitHub tab, and choosing where you want to save it (such as the Desktop).
 
-One way around having to clone your repository every time you start work would be to save it onto the network drive, such as into `public_html`, but this is currently not supported explicitly by CDA and will likely have its own problems. In the end, it's probably easier to clone each day.
+One way around having to clone your repository every time you start work would be to save it onto the network drive, such as into `public_html`, but this is currently __not supported explicitly by CDA__ and could have its own problems. In the end, it's probably safer to clone each day.
 
 <a name="thebasicworkflow"></a>
 ## The Basic Workflow
@@ -84,9 +84,9 @@ The basic idea behind using Git (via GitHub and GitHub Desktop) is to keep track
 
 1. You make some *changes* to your project in your local copy. Something like an hour's work, say, reaching some sort of defined goal perhaps. For example, perhaps you finish a new version of the CSS for a website.
 1. You *commit* these changes to the *local* repository on your computer using GitHub Desktop, adding a message like "Finished new CSS" that explains what you did. This stores this newest version of the project in the repository.
-1. At some point (either _right away_ or after more *commits*) you *sync* (or *push*) these changes to the *remote* repository on github.com using GitHub Desktop. This makes sure your newest version is also safe in the "cloud" (and can be seen by your collaborators if you have them).
+1. At some point (either _right away_ or after more *commits*) you *push* these changes to the *remote* repository on github.com using GitHub Desktop. This makes sure your newest version is also safe in the "cloud" (and can be seen by your collaborators if you have them).
 
-So basically you develop a rhythm of doing a chunk of work, *committing* and *syncing* it, doing another chunk of work, etc. If nothing else, this encourages you to think about your work more in terms of well-defined units.
+So basically you develop a rhythm of doing a chunk of work, *committing* and *pushing* it, doing another chunk of work, etc. If nothing else, this encourages you to think about your work more in terms of well-defined units.
 
 Let's try out the work flow...
 
@@ -112,26 +112,29 @@ Now that we've made a change to a file (the only file!) in our project, GitHub D
 1. Open GitHub Desktop and view your `dart450` repository in it (it will probably already be open, but otherwise select it in the left-hand pane of the interface)
 1. Notice that at the top middle there is now a tab that says "1 Uncommitted Change". This is because Git noticed you changed a file in your project. Click into this tab.
 1. Now you can see a list of all the files that have been changed (just `README.md` in this case) and green (added) and red (removed) highlighted text showing you what changes were made.
-1. We want to *commit* this change to our repository, so at the bottom left we add a summary of our changes (perhaps "Added description of repository") and then click "Commit to master". This stores the changes in our *local* repository.
-1. Now the file is stored on computer *and in your local copy of the repository* (but it is _not_ yet in the cloud on github.com)
+1. We want to *commit* this change to our repository, so at the bottom left we add a summary of our changes (perhaps "Added description of repository") and then click `Commit to master`. This stores the changes in our *local* repository.
+1. Now the file is stored on your computer *and in your local copy of the repository* (but it is _not_ yet in the cloud on github.com)
 
 ### Sync the repository
 
-In order to keep our *remote* repository (on github.com) up to date with our *local* repository (on our computer) we need to *sync* (also known as *push*) our local changes. Doing this is fortunately very simple.
+In order to keep our *remote* repository (on github.com) up to date with our *local* repository (on our computer) we need to *push* our local changes. Doing this is fortunately very simple.
 
-1. Click `Sync` at the top right of the GitHub Desktop interface. You should briefly see a little loading bar as it uploads your files.
+1. Click `Push origin` at the top right of the GitHub Desktop interface. You should briefly see a little loading bar as it uploads your files.
+
+That's it. If you want to prove to yourself it worked:
+
 1. Go to your repository on github.com (remember you can navigate there via the interface or go straight to github.com/yourusername/dart450/). Or just reload the page if you're already there.
 1. Check that the `README.md` displayed on the page reflects the changes you just *synced*.
 1. Now the file is store on the computer, in the local repository, *and on the remote repository*.
 
-***Remember: It is especially important on CDA computers to *sync* your work before leaving so you don't lose it when it is deleted from the computer.***  
+**Remember**: It is especially important on CDA computers to **commit and push your work before leaving** so you don't lose it when it is deleted from the computer.
 
-***If you can't commit and sync your work for some reason, make sure to ZIP the folder of the repository you're working with and save it somewhere like a USB drive, DropBox, Google Drive, your network home, etc. You can resume work on it next time by starting GitHub Desktop and dragging the folder into it.***
+**Note**: If you can't commit and/or push your work for some reason, make sure to copy the folder of the repository you're working with and save it somewhere like a USB drive, DropBox, Google Drive, your network home, etc. You might want to .zip it first depending on where you're storing it. You can resume work on it next time by starting GitHub Desktop and dragging the folder into it.
 
 ### Summary
 
 That's the basic working method with github.com and GitHub Desktop.
 
-1. Make changes to your project.
-1. Commit the changes to your local repository using GitHub Desktop.
-1. Sync changes to your remote repository on github.com using GitHub Desktop.
+1. __Make changes__ to your project.
+1. __Commit the changes__ to your local repository using GitHub Desktop.
+1. __Push the changes__ to your remote repository on github.com using GitHub Desktop.

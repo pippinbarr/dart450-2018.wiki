@@ -1,21 +1,23 @@
 ## Week 1 – Tuesday, 9 January 2018
 
 #### Discussion
-* [[People]]
-* This Wiki
-* [[Course Outline]] and [[Course Schedule]]
-* "[[Web Intervention]]"
+- This wiki
+- Reviewing the [[Course Outline]]
+- Reviewing the [[Course Schedule]] (here we are!)
+* Meeting the [[People]]
+* "[[Web Intervention]]"?
+* Last year's final projects
 
 #### Technical
-* Setting up basic web projects (remember HTML/CSS?)
-* [[Pippin's Introduction to Web Projects with Atom]]
-* Setting up and using [Git](https://hackernoon.com/understanding-git-fcffd87c15a3), [GitHub](http://www.github.com/) and [GitHub Desktop](https://desktop.github.com/) (see: [[Pippin's Introduction to Git and GitHub Desktop]])
-* Working with [GitHub Pages](https://pages.github.com/) (see: [[Pippin's Introduction to GitHub Pages]])
+* The [[Resources]] page
+* We remember HTML/CSS right? (if not, see the [[Resources]] for tutorials)
+* Our basic working environment: hand-coding web projects in Atom (see: [[Pippin's Introduction to Web Projects with Atom]])
+* Using code repositories for web projects: Setting up and using [Git](https://hackernoon.com/understanding-git-fcffd87c15a3), [GitHub](http://www.github.com/) and [GitHub Desktop](https://desktop.github.com/) (see: [[Pippin's Introduction to Git and GitHub Desktop]])
+* Hosting our work with [GitHub Pages](https://pages.github.com/) (see: [[Pippin's Introduction to GitHub Pages]])
 
-#### [[Exercise 01]] - Remembering HTML/CSS
-* Setting up a class repository
-* Creating a webpage
-* Using Git
+#### For next week:
+- [[Exercise 01]] - Remembering HTML/CSS
+- Think about net art (see the references in week 2 below)
 
 ---
 

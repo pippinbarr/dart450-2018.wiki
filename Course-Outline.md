@@ -72,7 +72,7 @@ Additionally, students will _use_ GitHub (or equivalent code repository) to save
 
 * Exercises (20%)
     * 8 pass/fail exercises worth 2.5% each
-    * Assigned weekly, due at 11:59PM on the following Monday
+    * Assigned weekly, due at 11:59PM on the following Tuesday (to give time to finish in class if needed)
 * Project 1 (10%)
    * Implementation
    * Artist's statement
@@ -82,7 +82,7 @@ Additionally, students will _use_ GitHub (or equivalent code repository) to save
       * Implementation
       * Artist's statement
 * Participation (20%)
-   * Participation includes attendance, asking questions, contributing to discussions, editing the wiki to share ideas, participating in critique
+   * Participation includes attendance, asking questions, contributing to discussions, editing the wiki to share ideas, participating in critique, attending office hours, asking for help
 
 
 ## French
@@ -108,7 +108,7 @@ Students have the right to write assignments in French at Concordia. Pippin can 
 
 ## The lab
 
-The practical work done in this class will take place in the computer lab EV 5.709 which contains 23 Mac machines. In order to use the machines you will need a CDA account (as above). In addition, it is vital to know and remember that **the computers do not keep work that you leave on their hard-drives**. So please, dear god, use a USB key or save your work to your network drive or use GitHub or something similar.
+The practical work done in this class will take place in the computer lab EV 5.709 which contains 23 Mac machines. In order to use the machines you will need a CDA account (as above). In addition, it is vital to know and remember that **the computers do not keep work that you leave on their hard-drives**. Please always be aware of this - however, the fact we will be using GitHub should make this a non-issue.
 
 You are of course welcome to use your own laptops and computers to the extent that you are able to install and manage the appropriate software on it, and the instructor will work to support that within reason.
 

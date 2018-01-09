@@ -45,5 +45,9 @@ Exercises are graded as either
   - (Note for repository links the username is _after_ the website address, you can just navigate to the correct folder in your repository and cut and paste the link here!)
 
 ### Marc-Olivier Lamothe
-- Exercice website: https://marcolamothe.github.io/dart450/exercices/exercice01/
-- Exercice source https://github.com/marcolamothe/dart450/tree/master/exercices/exercice01
+- Exercise website: https://marcolamothe.github.io/dart450/exercices/exercice01/
+- Exercise source https://github.com/marcolamothe/dart450/tree/master/exercices/exercice01
+
+### Emilie Brunet
+- Exercise website: https://emilielbrunet.github.io/dart450/Exercices/exercise01/
+- Exercise source https://github.com/emilielbrunet/dart450/Exercices/exercise01

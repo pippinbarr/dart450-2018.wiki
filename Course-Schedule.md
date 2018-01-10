@@ -1,4 +1,4 @@
-## Week 1 – Tuesday, 9 January 2018
+## ~~Week 1 – Tuesday, 9 January 2018~~
 
 #### Discussion
 - This wiki

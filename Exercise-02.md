@@ -1,0 +1,22 @@
+# Admin
+
+__Assigned__: 16 January 2018, in class  
+__Due__: 23 January 2018, 11:59PM  
+__Value__: 2.5% of final grade
+
+# Brief
+
+Create a conventional-looking single page website that uses jQuery to add unexpected and strange interactivity to its elements via jQuery's events and relevant functions like `animate()`, `css()`, `toggle()`, and so on. Try to discover at least one jQuery function we didn't talk about in class!
+
+# Blank Template
+
+[blank_template.zip](https://github.com/pippinbarr/dart450-2018/blob/master/examples/blank_template.zip)
+
+# Grading
+
+Exercises are not meant to be exhausting or stressful, but rather a chance to play with the technical and expressive possibilities of the programming learned in class.
+
+Exercises are graded as either
+
+* __Pass__: Genuine engagement with the concept of the exercise, effort made to use the technology creatively
+* __Fail__: Non submission, not-functional, or unacceptably minimal effort

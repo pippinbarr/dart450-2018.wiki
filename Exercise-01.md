@@ -85,5 +85,5 @@ Exercises are graded as either
 - Exercise source: https://github.com/jgarneaulevesque/dart450/tree/master/exercises/exercise01
 
 ### Claudia Goyette
-- Exercise website: https://claudiagoyette.github.io/dart450/exercise01/
+- Exercise website: https://claudiagoyette.github.io/dart450/exercise01/index.html
 - Exercise source: https://github.com/claudiagoyette/dart450/tree/master/exercice01

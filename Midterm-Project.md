@@ -1,5 +1,5 @@
 # Midterm Project: Interactive Personality
-**Due:** Friday, 16 February 2018, 11:59PM 
+**Due:** Friday, 16 February 2018, 11:59PM  
 **Grade:** This assignment is worth 10% of your final grade (see the [Rubric](#rubric) for grading guidelines)
 
 ## Contents

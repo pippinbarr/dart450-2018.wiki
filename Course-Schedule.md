@@ -33,6 +33,11 @@
 * Basic interactive events in jQuery
 * Minimalist debugging with the Console
 
+#### Assignments
+- [[Exercise 01]] due tonight before 11:59PM
+- [[Exercise 02]] due next week
+- [[Midterm Project]] assigned today
+
 #### References
 * Connor, Michael (2016). [Speaking in Net Language: My Boyfriend Came Back from the War](https://rhizome.org/editorial/2016/nov/10/my-boyfriend-came-back-from-the-war/). *Rhizome*, 10 November 2016.
 * Lialina, Olia (1996). [My Boyfriend Came Back from the War](http://archive.rhizome.org/anthology/lialina.html) [In Rhizome's Netscape Emulator]

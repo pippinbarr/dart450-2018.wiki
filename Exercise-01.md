@@ -83,3 +83,7 @@ Exercises are graded as either
 ### Jeanne Garneau-Lévesque
 - Exercise website:https://github.com/jgarneaulevesque/dart450/tree/master/exercises
 - Exercise source: https://github.com/jgarneaulevesque/dart450/tree/master/exercises/exercise01
+
+### Claudia Goyette
+- Exercise website: https://github.com/claudiagoyette/dart450/tree/master/exercises
+- Exercise source: https://github.com/claudiagoyette/dart450/tree/master/exercises/exercise01

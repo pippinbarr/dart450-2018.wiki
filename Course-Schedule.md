@@ -23,14 +23,15 @@
 
 ## Week 2 – Tuesday, 16 January 2018
 
-#### Discussion
-My Boyfriend Came Back from the War, the early internet, HTML, CSS, JavaScript, hypertexts, expressive webpages
+### [Week 02 Slides](https://pippinbarr.github.io/dart450-2018/slides/02-jQuery/)
+
+#### ~~Discussion~~
+~~My Boyfriend Came Back from the War, the early internet, HTML, CSS, JavaScript, hypertexts, expressive webpages~~
 
 #### Technical
 * Introducing [jQuery](http://jquery.com/) and JavaScript Libraries
 * Basic interactive events in jQuery
 * Minimalist debugging with the Console
-* Functions for organisation
 
 #### References
 * Connor, Michael (2016). [Speaking in Net Language: My Boyfriend Came Back from the War](https://rhizome.org/editorial/2016/nov/10/my-boyfriend-came-back-from-the-war/). *Rhizome*, 10 November 2016.

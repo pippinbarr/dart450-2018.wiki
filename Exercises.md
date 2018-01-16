@@ -3,7 +3,10 @@
 __Assigned__: 9 January 2018  
 __Due__: 16 January 2018, 11:59PM 
 
-## Exercise 02
+## [[Exercise 02]] - jQuery
+
+__Assigned__: 16 January 2018  
+__Due__: 23 January 2018, 11:59PM 
 
 ## Exercise 03
 

@@ -71,3 +71,7 @@ Exercises are graded as either
 ### Kathleen Capiral
 - Exercise website: https://kcapiral.github.io/dart450/exercises/exercise01/
 - Exercise source: https://github.com/kcapiral/dart450/tree/master/exercises/exercise01
+
+### Jonathan Béliveau
+- Exercise website: https://jonathan234.github.io/dart450/exercises/exercise01/
+- Exercise source: https://github.com/jonathan234/dart450/tree/master/exercises/exercise01

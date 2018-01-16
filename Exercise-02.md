@@ -6,7 +6,7 @@ __Value__: 2.5% of final grade
 
 # Brief
 
-Create a conventional-looking single page website that uses jQuery to add unexpected and strange interactivity to its elements via jQuery's events and relevant functions like `animate()`, `css()`, `toggle()`, and so on. Try to discover at least one jQuery function we didn't talk about in class!
+Create a conventional-looking single page homepage for yourself that uses jQuery to add unexpected and strange interactivity to its elements. The interactivity will ideally also tell us something about the "real" you. (This will also serve as a rapid prototype to start your [[Midterm Project]], which is nice!) Use jQuery's events (like 'click' and 'mouseover' and 'dblclick') and relevant functions (like `animate()`, `css()`, `toggle()`, and so on). Try to discover at least one jQuery function we didn't talk about in class!
 
 # Blank Template
 

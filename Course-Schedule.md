@@ -26,7 +26,7 @@
 ### [Week 02 Slides](https://pippinbarr.github.io/dart450-2018/slides/02-jQuery/)
 
 #### ~~Discussion~~
-~~My Boyfriend Came Back from the War, the early internet, HTML, CSS, JavaScript, hypertexts, expressive webpages~~
+~~My Boyfriend Came Back from the War, the early internet, HTML, CSS, JavaScript, hypertexts, expressive webpages~~ __Next week instead?__
 
 #### Technical
 * Introducing [jQuery](http://jquery.com/) and JavaScript Libraries

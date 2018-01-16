@@ -78,4 +78,4 @@ Exercises are graded as either
 
 ### Sevan Belleau
 - Exercise website: https://seva7.github.io/dart450/exercises/exercise01_template/
-- Exercise source: https://github.com/seva7/dart450/tree/master/exercises/exercise01_template
+- Exercise source: https://github.com/seva7/dart450/tree/master/exercices/exercise01_template

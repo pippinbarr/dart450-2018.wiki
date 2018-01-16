@@ -23,12 +23,11 @@
 
 ## Week 2 – Tuesday, 16 January 2018
 
-### [Week 02 Slides](https://pippinbarr.github.io/dart450-2018/slides/02-jQuery/)
-
 #### ~~Discussion~~
 ~~My Boyfriend Came Back from the War, the early internet, HTML, CSS, JavaScript, hypertexts, expressive webpages~~ __Next week instead?__
 
 #### Technical
+* [Week 02 jQuery slides](https://pippinbarr.github.io/dart450-2018/slides/02-jQuery/)
 * Introducing [jQuery](http://jquery.com/) and JavaScript Libraries
 * Basic interactive events in jQuery
 * Minimalist debugging with the Console

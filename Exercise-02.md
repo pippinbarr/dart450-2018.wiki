@@ -20,3 +20,9 @@ Exercises are graded as either
 
 * __Pass__: Genuine engagement with the concept of the exercise, effort made to use the technology creatively
 * __Fail__: Non submission, not-functional, or unacceptably minimal effort
+
+
+
+
+Exercise website: https://marcolamothe.github.io/dart450/exercices/exercice02/
+Exercise source: https://github.com/marcolamothe/dart450/tree/master/exercices/exercice02

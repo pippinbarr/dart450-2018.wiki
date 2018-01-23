@@ -1,0 +1,30 @@
+# Admin
+
+__Assigned__: 23 January 2018, in class  
+__Due__: 30 January 2018, 11:59PM  
+__Value__: 2.5% of final grade
+
+# Brief
+
+Create a single webpage that tells a (very short!) story with words and/or images. Use jQuery functions to make the story interactive in some simple way(s). Consider using the time functions `setTimeout()` and/or `setInterval()` to add a sense of time to the story. If using variables makes sense, use them.
+
+For example, you could display a story piece by piece at a set interval, or perhaps multiple pieces at different intervals so that they overlap and interrelate. You could have the name of a character who dies fade out everywhere in the story on mouseover to convey their vanishing from the world (hint: use a `span` tag for that). Or anything else you find interesting!
+
+# Blank Template
+
+[blank_template.zip](https://github.com/pippinbarr/dart450-2018/blob/master/examples/blank_template.zip)
+
+# Grading
+
+Exercises are not meant to be exhausting or stressful, but rather a chance to play with the technical and expressive possibilities of the programming learned in class.
+
+Exercises are graded as either
+
+* __Pass__: Genuine engagement with the concept of the exercise, effort made to use the technology creatively
+* __Fail__: Non submission, not-functional, or unacceptably minimal effort
+
+# Submissions
+
+## John Exampleperson
+- Exercise source: https://www.github.com/johnexampleperson/dart450/tree/master/exercises/exercise03/
+- Exercise webpage: https://johnexampleperson.github.io/dart450/exercises/exercise03/

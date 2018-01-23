@@ -43,9 +43,13 @@
 ## Week 3 – Tuesday, 23 January 2018
 
 #### Discussion
-My Boyfriend Came Back from the War, the early internet, HTML, CSS, JavaScript, hypertexts, expressive webpages
+[Week 03 Discussion slides](https://pippinbarr.github.io/dart450-2018/slides/03-Expressive-webpages/)
+
+- My Boyfriend Came Back from the War, the early internet, HTML, CSS, JavaScript, hypertexts, expressive webpages
 
 #### Technical
+[Week 03 Technical slides](https://pippinbarr.github.io/dart450-2018/slides/03-Variables/)
+
 * Variables and the basic types of values
 * jQuery values
 * Basic JavaScript objects

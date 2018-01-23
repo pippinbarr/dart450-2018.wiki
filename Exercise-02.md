@@ -68,5 +68,5 @@ Exercise source: https://github.com/emilielbrunet/dart450/tree/master/exercises/
 - Exercise source: https://github.com/gavinpark/dart450/tree/master/exercises/exercise02
 
 ### Sévan Belleau 
-- Exercise website: https://Seva7.github.io/dart450/exercises/exercise02/
+- Exercise website: https://seva7.github.io/dart450/exercises/exercise02/
 - Exercise source: https://github.com/seva7/Exercise02

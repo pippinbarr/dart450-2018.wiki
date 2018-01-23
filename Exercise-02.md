@@ -42,3 +42,7 @@ Exercise source: https://github.com/marcolamothe/dart450/tree/master/exercices/e
 Exercise website: https://emilielbrunet.github.io/dart450/Exercises/exercise02/
 
 Exercise source: https://github.com/emilielbrunet/dart450/tree/master/exercises/exercise02
+
+### Kevin Lam
+- Exercise website: https://kevglam.github.io/dart450/exercises/exercise02/
+- Exercise source: https://github.com/kevglam/dart450/tree/master/exercises/exercise02

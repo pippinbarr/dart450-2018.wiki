@@ -43,7 +43,7 @@
 ## Week 3 – Tuesday, 23 January 2018
 
 #### Discussion
-[Week 03 Discussion slides](https://pippinbarr.github.io/dart450-2018/slides/03-Expressive-webpages/)
+[Week 03 Discussion slides](https://pippinbarr.github.io/dart450-2018/slides/03-Expressive-webpages/index.html#1)
 
 - My Boyfriend Came Back from the War, the early internet, HTML, CSS, JavaScript, hypertexts, expressive webpages
 

@@ -21,10 +21,10 @@
 
 ---
 
-## Week 2 – Tuesday, 16 January 2018
+## ~~Week 2 – Tuesday, 16 January 2018~~
 
 #### ~~Discussion~~
-~~My Boyfriend Came Back from the War, the early internet, HTML, CSS, JavaScript, hypertexts, expressive webpages~~ __Next week instead?__
+~~My Boyfriend Came Back from the War, the early internet, HTML, CSS, JavaScript, hypertexts, expressive webpages~~ __Next week instead__
 
 #### Technical
 * [Week 02 jQuery slides](https://pippinbarr.github.io/dart450-2018/slides/02-jQuery/)
@@ -50,14 +50,15 @@
 ## Week 3 – Tuesday, 23 January 2018
 
 #### Discussion
-Web aesthetics, Internet Ugly
+My Boyfriend Came Back from the War, the early internet, HTML, CSS, JavaScript, hypertexts, expressive webpages
+
+Next week: Web aesthetics, Internet Ugly
 
 #### Technical
 * Variables and the basic types of values
 * jQuery values
 * Basic JavaScript objects
 * [localStorage](https://www.w3schools.com/html/html5_webstorage.asp) to remember information between browsing sessions
-* A mention of arrays
 
 #### References
 * Douglas, Nick (2014). *[It’s Supposed to Look Like Shit](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56629)*. Journal of Visual Culture, 13:3.

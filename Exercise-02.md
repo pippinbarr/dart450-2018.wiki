@@ -54,3 +54,7 @@ Exercise source: https://github.com/emilielbrunet/dart450/tree/master/exercises/
 ### Jeanne Garneau-Lévesque
 - Exercise website: https://github.com/jgarneaulevesque/exercise02
 - Exercise source:https://github.com/jgarneaulevesque/exercise02/blob/master/index.html
+
+### Jonathan Béliveau
+- Exercise website: https://jonathan234.github.io/dart450/exercises/exercise02/
+- Exercise source: https://github.com/jonathan234/dart450/tree/master/exercises/exercise02

@@ -50,3 +50,7 @@ Exercise source: https://github.com/emilielbrunet/dart450/tree/master/exercises/
 ### Kathleen Capiral
 - Exercise website: https://kcapiral.github.io/dart450/exercises/exercise02/
 - Exercise source: https://github.com/kcapiral/dart450/tree/master/exercises/exercise02
+
+### Jeanne Garneau-Lévesque
+-Exercise website: https://github.com/jgarneaulevesque/exercise02
+-Exercise source:https://github.com/jgarneaulevesque/exercise02/blob/master/index.html

@@ -37,22 +37,13 @@
 - [[Exercise 02]] due next week
 - [[Midterm Project]] assigned today
 
-#### References
-* Connor, Michael (2016). [Speaking in Net Language: My Boyfriend Came Back from the War](https://rhizome.org/editorial/2016/nov/10/my-boyfriend-came-back-from-the-war/). *Rhizome*, 10 November 2016.
-* Lialina, Olia (1996). [My Boyfriend Came Back from the War](http://archive.rhizome.org/anthology/lialina.html) [In Rhizome's Netscape Emulator]
-* Lialina, Olia (1996). [My Boyfriend Came Back from the War](http://www.teleportacia.org/war/) [Original]
-* Galloway, Alexander (2016). [Jodi's Infrastructure](http://www.e-flux.com/journal/74/59810/jodi-s-infrastructure/)
-* [wwwwwwwww.jodi.org](http://wwwwwwwww.jodi.org/)
-* [Kyle McDonald](http://www.kylemcdonald.net/)
-* [Dries Depoorter](http://driesdepoorter.be/)
+
 ---
 
 ## Week 3 – Tuesday, 23 January 2018
 
 #### Discussion
 My Boyfriend Came Back from the War, the early internet, HTML, CSS, JavaScript, hypertexts, expressive webpages
-
-Next week: Web aesthetics, Internet Ugly
 
 #### Technical
 * Variables and the basic types of values
@@ -61,14 +52,21 @@ Next week: Web aesthetics, Internet Ugly
 * [localStorage](https://www.w3schools.com/html/html5_webstorage.asp) to remember information between browsing sessions
 
 #### References
-* Douglas, Nick (2014). *[It’s Supposed to Look Like Shit](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56629)*. Journal of Visual Culture, 13:3.
+* Connor, Michael (2016). [Speaking in Net Language: My Boyfriend Came Back from the War](https://rhizome.org/editorial/2016/nov/10/my-boyfriend-came-back-from-the-war/). *Rhizome*, 10 November 2016.
+* Lialina, Olia (1996). [My Boyfriend Came Back from the War](http://archive.rhizome.org/anthology/lialina.html) [In Rhizome's Netscape Emulator]
+* Lialina, Olia (1996). [My Boyfriend Came Back from the War](http://www.teleportacia.org/war/) [Original]
+* Galloway, Alexander (2016). [Jodi's Infrastructure](http://www.e-flux.com/journal/74/59810/jodi-s-infrastructure/)
+* [wwwwwwwww.jodi.org](http://wwwwwwwww.jodi.org/)
+* [Kyle McDonald](http://www.kylemcdonald.net/)
+* [Dries Depoorter](http://driesdepoorter.be/)
+
 
 ---
 
 ## Week 4 – Tuesday, 30 January 2018
 
 #### Discussion
-Playfulness, productivity and work interfaces
+Web aesthetics, Internet Ugly
 
 #### Technical
 * Conditionals
@@ -79,15 +77,16 @@ Playfulness, productivity and work interfaces
 * [setTimeout()](https://www.w3schools.com/jsref/met_win_settimeout.asp) for delays
 
 #### References
-* Gaver, Bill (2009). [Designing for Homo Ludens (Still)](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56625). In Thomas Binder, Jonas Löwgren, Lone Malmborg, Eds. *(Re)Searching The Digital Bauhaus*
-* Gaver, Bill (2003). *[Ambiguity as a Resource for Design](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56633)*. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems.
+* Douglas, Nick (2014). *[It’s Supposed to Look Like Shit](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56629)*. Journal of Visual Culture, 13:3.
+
 
 ---
 
 ## Week 5 – Tuesday, 6 February 2018
 
 #### Discussion
-Abusive design, dialogic design, game design
+Playfulness, productivity and work interfaces
+
 
 #### Technical
 * Loops and repetition
@@ -98,7 +97,9 @@ Abusive design, dialogic design, game design
 * [blast.js](http://velocityjs.org/blast/) and [lettering.js](http://letteringjs.com/) for typography
 
 #### References
-* Wilson, Douglas and Sicart, Miguel (2010). *[Now It's Personal: On Abusive Game Design](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56631)*. In Proceedings of FuturePlay 2010.
+* Gaver, Bill (2009). [Designing for Homo Ludens (Still)](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56625). In Thomas Binder, Jonas Löwgren, Lone Malmborg, Eds. *(Re)Searching The Digital Bauhaus*
+* Gaver, Bill (2003). *[Ambiguity as a Resource for Design](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56633)*. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems.
+
 
 ---
 
@@ -107,7 +108,8 @@ Abusive design, dialogic design, game design
 ## [[Midterm Project]] is due next Monday morning at 9AM!
 
 #### Discussion
-Counter-functional things, doing the "wrong" thing in interesting ways
+Abusive design, dialogic design, game design
+
 
 #### Technical
 * Return to functions to learn about parameters and returning
@@ -116,9 +118,7 @@ Counter-functional things, doing the "wrong" thing in interesting ways
 * Reviewing debugging (introducing the debugger)
 
 #### References
-* Pierce, James and Paulos, Eric (2014). *[Counterfunctional Things](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56632)*. Proceedings of the 2014 conference on Designing interactive systems.
-* Dunne, Anthony (1999). [The Post-Optimal Object](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56628). *Hertzian Tales*. MIT Press.
-* Dunne, Anthony (1999). [(In)Human Factors](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56627). *Hertzian Tales*. MIT Press.
+* Wilson, Douglas and Sicart, Miguel (2010). *[Now It's Personal: On Abusive Game Design](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56631)*. In Proceedings of FuturePlay 2010.
 
 ---
 
@@ -130,7 +130,8 @@ Counter-functional things, doing the "wrong" thing in interesting ways
 
 
 #### Discussion
-Adversarial design, politics in interactivity
+Counter-functional things, doing the "wrong" thing in interesting ways
+
 
 #### Technical
 * Introduction to libraries
@@ -139,8 +140,11 @@ Adversarial design, politics in interactivity
 * Simple JavaScript Audio
 
 #### References
-* Disalvo, Carl (2012). Chapter 1: Design and Agonism. In *[Adversarial Design](http://0-lib.myilibrary.com.mercury.concordia.ca/?id=359432)*. MIT Press.
-* Auger, James (2013). [Speculative Design: Crafting the Speculation](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56626). *Digital Creativity*, 24(1).
+* Pierce, James and Paulos, Eric (2014). *[Counterfunctional Things](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56632)*. Proceedings of the 2014 conference on Designing interactive systems.
+* Dunne, Anthony (1999). [The Post-Optimal Object](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56628). *Hertzian Tales*. MIT Press.
+* Dunne, Anthony (1999). [(In)Human Factors](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56627). *Hertzian Tales*. MIT Press.
+
+
 
 ---
 
@@ -162,16 +166,17 @@ Adversarial design, politics in interactivity
 ## Week 9 – Tuesday, 13 March 2018
 
 #### Discussion
-Algorithm culture, automated culture
+Adversarial design, politics in interactivity
+
 
 #### Technical
 * [jQuery UI](http://jqueryui.com/)
 * Requests
 
+
 #### References
-* Bridle, James (2017). *[There is something wrong on the internet](https://medium.com/@jamesbridle/something-is-wrong-on-the-internet-c39c471271d2)*
-* Mordvintsev, Alexander and Olah, Christophe and Tyke, Mike (2015). *[Inceptionism: Going Deeper into Neural Networks](https://research.googleblog.com/2015/06/inceptionism-going-deeper-into-neural.html)*.
-* [Sunspring](https://www.youtube.com/watch?v=LY7x2Ihqjmc) (Movie with AI-generated script)
+* Disalvo, Carl (2012). Chapter 1: Design and Agonism. In *[Adversarial Design](http://0-lib.myilibrary.com.mercury.concordia.ca/?id=359432)*. MIT Press.
+* Auger, James (2013). [Speculative Design: Crafting the Speculation](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56626). *Digital Creativity*, 24(1).
 
 ---
 
@@ -182,7 +187,8 @@ Algorithm culture, automated culture
 ## Week 10 – Tuesday, 27 March 2018
 
 #### Discussion
-Time, speed, efficiency
+Algorithm culture, automated culture
+
 
 #### Technical
 * [Animate on Scroll](https://github.com/michalsnik/aos)
@@ -190,17 +196,26 @@ Time, speed, efficiency
 * Requests
 
 #### References
-* Lars Hallnas and Jonas Redstrom (2001). [Slow Technology: Designing for Reflection](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56630). *Personal and Ubiquitous Computing* archive, Volume 5 Issue 3. 
+* Bridle, James (2017). *[There is something wrong on the internet](https://medium.com/@jamesbridle/something-is-wrong-on-the-internet-c39c471271d2)*
+* Mordvintsev, Alexander and Olah, Christophe and Tyke, Mike (2015). *[Inceptionism: Going Deeper into Neural Networks](https://research.googleblog.com/2015/06/inceptionism-going-deeper-into-neural.html)*.
+* [Sunspring](https://www.youtube.com/watch?v=LY7x2Ihqjmc) (Movie with AI-generated script)
+
 
 
 ---
 
 ## Week 11 – Tuesday, 3 April 2018
 
+#### Discussion?
+Time, speed, efficiency
+
 #### Technical
 * [tracking.js](https://trackingjs.com/)
 * Requests
 * [[Final Project]] support
+
+#### References
+* Lars Hallnas and Jonas Redstrom (2001). [Slow Technology: Designing for Reflection](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56630). *Personal and Ubiquitous Computing* archive, Volume 5 Issue 3. 
 
 ---
 

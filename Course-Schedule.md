@@ -52,6 +52,7 @@
 
 * Variables and the basic types of values
 * Basic JavaScript objects (and jQuery objects)
+* Changing variables
 * [localStorage](https://www.w3schools.com/html/html5_webstorage.asp) to remember information between browsing sessions
 
 #### Assignments

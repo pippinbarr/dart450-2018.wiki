@@ -52,5 +52,5 @@ Exercise source: https://github.com/emilielbrunet/dart450/tree/master/exercises/
 - Exercise source: https://github.com/kcapiral/dart450/tree/master/exercises/exercise02
 
 ### Jeanne Garneau-Lévesque
--Exercise website: https://github.com/jgarneaulevesque/exercise02
--Exercise source:https://github.com/jgarneaulevesque/exercise02/blob/master/index.html
+- Exercise website: https://github.com/jgarneaulevesque/exercise02
+- Exercise source:https://github.com/jgarneaulevesque/exercise02/blob/master/index.html

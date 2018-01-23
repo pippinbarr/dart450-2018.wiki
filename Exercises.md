@@ -8,7 +8,11 @@ __Due__: 16 January 2018, 11:59PM
 __Assigned__: 16 January 2018  
 __Due__: 23 January 2018, 11:59PM 
 
-## Exercise 03
+## [[Exercise 03]]
+
+__Assigned__: 23 January 2018  
+__Due__: 30 January 2018, 11:59PM 
+
 
 ## Exercise 04
 

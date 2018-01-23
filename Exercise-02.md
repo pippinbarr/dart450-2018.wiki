@@ -58,3 +58,7 @@ Exercise source: https://github.com/emilielbrunet/dart450/tree/master/exercises/
 ### Jonathan Béliveau
 - Exercise website: https://jonathan234.github.io/dart450/exercises/exercise02/
 - Exercise source: https://github.com/jonathan234/dart450/tree/master/exercises/exercise02
+
+### Victor Le
+- Exercise website: https://victordhb.github.io/dart450/exercises/exercise02/
+- Exercise source: https://github.com/victordhb/dart450/tree/master/exercises/exercise02

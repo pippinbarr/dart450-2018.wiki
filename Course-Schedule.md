@@ -60,6 +60,7 @@ My Boyfriend Came Back from the War, the early internet, HTML, CSS, JavaScript, 
 * Connor, Michael (2016). [Speaking in Net Language: My Boyfriend Came Back from the War](https://rhizome.org/editorial/2016/nov/10/my-boyfriend-came-back-from-the-war/). *Rhizome*, 10 November 2016.
 * Lialina, Olia (1996). [My Boyfriend Came Back from the War](http://archive.rhizome.org/anthology/lialina.html) [In Rhizome's Netscape Emulator]
 * Lialina, Olia (1996). [My Boyfriend Came Back from the War](http://www.teleportacia.org/war/) [Original]
+* [Remixes of My Boyfriend Came Back from the War](http://myboyfriendcamebackfromth.ewar.ru/)
 * Galloway, Alexander (2016). [Jodi's Infrastructure](http://www.e-flux.com/journal/74/59810/jodi-s-infrastructure/)
 * [wwwwwwwww.jodi.org](http://wwwwwwwww.jodi.org/)
 * [Kyle McDonald](http://www.kylemcdonald.net/)

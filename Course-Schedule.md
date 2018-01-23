@@ -51,8 +51,7 @@
 [Week 03 Technical slides](https://pippinbarr.github.io/dart450-2018/slides/03-Variables/)
 
 * Variables and the basic types of values
-* jQuery values
-* Basic JavaScript objects
+* Basic JavaScript objects (and jQuery objects)
 * [localStorage](https://www.w3schools.com/html/html5_webstorage.asp) to remember information between browsing sessions
 
 #### Assignments

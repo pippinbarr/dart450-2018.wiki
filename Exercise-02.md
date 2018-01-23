@@ -46,3 +46,7 @@ Exercise source: https://github.com/emilielbrunet/dart450/tree/master/exercises/
 ### Kevin Lam
 - Exercise website: https://kevglam.github.io/dart450/exercises/exercise02/
 - Exercise source: https://github.com/kevglam/dart450/tree/master/exercises/exercise02
+
+### Kathleen Capiral
+- Exercise website: https://kcapiral.github.io/dart450/exercises/exercise02/
+- Exercise source: https://github.com/kcapiral/dart450/tree/master/exercises/exercise02

@@ -51,6 +51,11 @@ My Boyfriend Came Back from the War, the early internet, HTML, CSS, JavaScript, 
 * Basic JavaScript objects
 * [localStorage](https://www.w3schools.com/html/html5_webstorage.asp) to remember information between browsing sessions
 
+#### Assignments
+- [[Exercise 02]] due tonight before 11:59PM
+- [[Exercise 03]] due next week
+- [[Midterm Project]] is ongoing
+
 #### References
 * Connor, Michael (2016). [Speaking in Net Language: My Boyfriend Came Back from the War](https://rhizome.org/editorial/2016/nov/10/my-boyfriend-came-back-from-the-war/). *Rhizome*, 10 November 2016.
 * Lialina, Olia (1996). [My Boyfriend Came Back from the War](http://archive.rhizome.org/anthology/lialina.html) [In Rhizome's Netscape Emulator]

@@ -70,3 +70,7 @@ Exercise source: https://github.com/emilielbrunet/dart450/tree/master/exercises/
 ### Sévan Belleau 
 - Exercise website: https://seva7.github.io/dart450/exercises/exercise02/
 - Exercise source: https://github.com/seva7/dart450/tree/master/exercises/exercise02
+
+### Laura Herrnandez
+- Exercise website: https://laura-hdz.github.io/dart450/exercises/exercise02/
+- Exercise source: https://github.com/Laura-Hdz/dart450/tree/master/exercises/exercise02

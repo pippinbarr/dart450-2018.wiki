@@ -74,3 +74,6 @@ Exercise source: https://github.com/emilielbrunet/dart450/tree/master/exercises/
 ### Laura Herrnandez
 - Exercise website: https://laura-hdz.github.io/dart450/exercises/exercise02/
 - Exercise source: https://github.com/Laura-Hdz/dart450/tree/master/exercises/exercise02
+### Emma Spellacy
+-exercise website: https://espells.github.io/dart450/exercises/exercise_2
+-exercise source: https://github.com/espells/dart450/tree/master/exercises/exercise_2

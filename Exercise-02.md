@@ -73,3 +73,7 @@ Exercises are graded as either
 ### Emma Spellacy
 -exercise website: https://espells.github.io/dart450/exercises/exercise_2
 -exercise source: https://github.com/espells/dart450/tree/master/exercises/exercise_2
+
+### Claudia Goyette
+- exercise website:
+- exercice source: https://github.com/claudiagoyette/dart450/tree/master/exercises/exercise2

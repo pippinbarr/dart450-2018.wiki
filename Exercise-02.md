@@ -75,5 +75,5 @@ Exercises are graded as either
 -exercise source: https://github.com/espells/dart450/tree/master/exercises/exercise_2
 
 ### Claudia Goyette
-- exercise website:
+- exercise website: https://claudiagoyette.github.io/dart450/exercises/exercise2/
 - exercice source: https://github.com/claudiagoyette/dart450/tree/master/exercises/exercise2

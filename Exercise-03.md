@@ -28,3 +28,6 @@ Exercises are graded as either
 ## John Exampleperson
 - Exercise source: https://www.github.com/johnexampleperson/dart450/tree/master/exercises/exercise03/
 - Exercise webpage: https://johnexampleperson.github.io/dart450/exercises/exercise03/
+## Emma Spellacy
+- Exercise source: https://github.com/espells/dart450/tree/master/exercises/exercise_03
+- Exercise webspage: https://espells.github.io/dart450/exercises/exercise_03/

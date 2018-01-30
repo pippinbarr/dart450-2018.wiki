@@ -81,6 +81,7 @@
 [Week 04 Discussion slides](https://pippinbarr.github.io/dart450-2018/slides/04-Internet-ugly/index.html#1)
 
 - Web aesthetics, Internet Ugly
+- [Get X, Avoid Y](http://www.pippinbarr.com/2014/06/24/get-x-avoid-y/)
 
 #### Technical
 

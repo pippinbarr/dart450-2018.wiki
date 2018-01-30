@@ -31,3 +31,6 @@ Exercises are graded as either
 ## Emma Spellacy
 - Exercise source: https://github.com/espells/dart450/tree/master/exercises/exercise_03
 - Exercise webspage: https://espells.github.io/dart450/exercises/exercise_03/
+## Kathleen Capiral
+- Exercise source: https://github.com/kcapiral/dart450/tree/master/exercises/exercise03
+- Exercise webspage: https://kcapiral.github.io/dart450/exercises/exercise03/

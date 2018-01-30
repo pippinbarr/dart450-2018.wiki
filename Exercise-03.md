@@ -37,3 +37,6 @@ Exercises are graded as either
 ## Victor Le
 - Exercise source: https://github.com/victordhb/dart450/tree/master/exercises/exercise03
 - Exercise webspage: https://victordhb.github.io/dart450/exercises/exercise03/
+## Marc-Olivier Lamothe
+- Exercice source: https://github.com/marcolamothe/dart450/tree/master/exercices/exercice03
+- Exercice webpage: https://marcolamothe.github.io/dart450/exercices/exercice03/index.html

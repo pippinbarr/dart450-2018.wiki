@@ -124,7 +124,7 @@ Playfulness, productivity and work interfaces
 
 ## Week 6 – Tuesday, 13 February 2018
 
-## [[Midterm Project]] is due next Monday morning at 9AM!
+## [[Midterm Project]] is due on Friday the 16th at 11:59PM!
 
 #### Discussion
 Abusive design, dialogic design, game design

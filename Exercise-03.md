@@ -43,3 +43,6 @@ Exercises are graded as either
 ## Kevin Lam
 - Exercise source: https://github.com/kevglam/dart450/tree/master/exercises/exercise03
 - Exercise website: https://kevglam.github.io/dart450/exercises/exercise03/
+## Emilie Brunet
+- Exercise source: https://github.com/emilielbrunet/dart450/tree/master/Exercises/exercise03
+- Exercise website: https://emilielbrunet.github.io/dart450/Exercises/exercise03/

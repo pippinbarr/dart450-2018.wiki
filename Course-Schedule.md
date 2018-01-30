@@ -71,6 +71,7 @@
 * [Dries Depoorter](http://driesdepoorter.be/)
 
 
+
 ---
 
 ## Week 4 – Tuesday, 30 January 2018
@@ -88,6 +89,11 @@
 * [=== vs. ==](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness)
 * Conditionals
 * [Week 04 Examples](https://github.com/pippinbarr/dart450-2018/tree/master/examples/week04)
+
+#### Assignments
+- [[Exercise 03]] due tonight before 11:59PM
+- [[Exercise 04]] due next week
+- [[Midterm Project]] is ongoing
 
 #### References
 * Douglas, Nick (2014). *[It’s Supposed to Look Like Shit](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56629)*. Journal of Visual Culture, 13:3.

@@ -40,7 +40,7 @@
 
 ---
 
-## Week 3 – Tuesday, 23 January 2018
+## ~~Week 3 – Tuesday, 23 January 2018~~
 
 #### Discussion
 [Week 03 Discussion slides](https://pippinbarr.github.io/dart450-2018/slides/03-Expressive-webpages/index.html#1)
@@ -76,16 +76,18 @@
 ## Week 4 – Tuesday, 30 January 2018
 
 #### Discussion
-Web aesthetics, Internet Ugly
+
+[Week 04 Discussion slides](https://pippinbarr.github.io/dart450-2018/slides/04-Internet-ugly/index.html#1)
+
+- Web aesthetics, Internet Ugly
 
 #### Technical
-* === ???
+
+[Week 04 Technical slides](https://pippinbarr.github.io/dart450-2018/slides/04-Conditionals/)
+
+* [=== vs. ==](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness)
 * Conditionals
-* jQuery events again
-* Checking input (which key? where's the mouse?)
-* The [Date](https://www.w3schools.com/jsref/jsref_obj_date.asp) object for checking time
-* [Math.random()](https://www.w3schools.com/jsref/jsref_random.asp) for random and probabilistic behaviour
-* [setTimeout()](https://www.w3schools.com/jsref/met_win_settimeout.asp) for delays
+* [Week 04 Examples](https://github.com/pippinbarr/dart450-2018/tree/master/examples/week04)
 
 #### References
 * Douglas, Nick (2014). *[It’s Supposed to Look Like Shit](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56629)*. Journal of Visual Culture, 13:3.

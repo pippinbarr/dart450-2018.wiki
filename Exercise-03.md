@@ -55,3 +55,6 @@ Exercises are graded as either
 ## Sévan Belleau
 - Exercise source: https://github.com/seva7/dart450/tree/master/exercises/exercise03
 - Exercise website: https://seva7.github.io/dart450/exercises/exercise03/
+## Claudia Goyette
+- Exercise source: https://github.com/claudiagoyette/dart450/tree/master/exercises/exercise3
+- Exercise website: https://claudiagoyette.github.io/dart450/exercises/exercise3/

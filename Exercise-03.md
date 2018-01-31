@@ -46,3 +46,6 @@ Exercises are graded as either
 ## Emilie Brunet
 - Exercise source: https://github.com/emilielbrunet/dart450/tree/master/Exercises/exercise03
 - Exercise website: https://emilielbrunet.github.io/dart450/Exercises/exercise03/
+## Jeanne Garneau-Lévesque
+- Exercise source:https://github.com/jgarneaulevesque/dart450/tree/master/exercises/exercise03
+- Exercise website:https://jgarneaulevesque.github.io/dart450/exercises/exercise03

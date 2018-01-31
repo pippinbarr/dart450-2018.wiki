@@ -58,3 +58,6 @@ Exercises are graded as either
 ## Claudia Goyette
 - Exercise source: https://github.com/claudiagoyette/dart450/tree/master/exercises/exercise3
 - Exercise website: https://claudiagoyette.github.io/dart450/exercises/exercise3/
+## Laura Hernandez
+- Exercise source: https://github.com/Laura-Hdz/dart450/tree/master/exercises/exercise03
+- Exercise website: https://laura-hdz.github.io/dart450/exercises/exercise03/

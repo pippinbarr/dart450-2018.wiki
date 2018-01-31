@@ -52,3 +52,6 @@ Exercises are graded as either
 ## Jonathan Béliveau
 - Exercise source: https://github.com/jonathan234/dart450/tree/master/exercises/exercise03
 - Exercise website: https://jonathan234.github.io/dart450/exercises/exercise03/
+## Sévan Belleau
+- Exercise source: https://github.com/seva7/dart450/tree/master/exercises/exercise03
+- Exercise website: https://seva7.github.io/dart450/exercises/exercise03/

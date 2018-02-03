@@ -16,7 +16,7 @@ __Due__: 30 January 2018, 11:59PM
 ## [[Exercise 04]] - Ugly
 
 __Assigned__: 30 January 2018  
-__Due__: 6 January 2018, 11:59PM 
+__Due__: 6 February 2018, 11:59PM 
 
 ## Exercise 05
 

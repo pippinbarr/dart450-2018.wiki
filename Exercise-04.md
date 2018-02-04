@@ -34,3 +34,7 @@ Exercises are graded as either
 ## Marc-Olivier Lamothe
 - Exercise source: https://github.com/marcolamothe/dart450/tree/master/exercices/exercice04
 - Exercise webpage: https://marcolamothe.github.io/dart450/exercices/exercice04/index.html
+
+## Kathleen Capiral
+- Exercise source: https://github.com/kcapiral/dart450/tree/master/exercises/exercise04
+- Exercise webpage: https://kcapiral.github.io/dart450/exercises/exercise04/

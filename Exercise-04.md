@@ -46,3 +46,7 @@ Exercises are graded as either
 ## Victor Le
 - Exercise source: https://github.com/victordhb/dart450/tree/master/exercises/exercise04
 - Exercise website: https://victordhb.github.io/dart450/exercises/exercise04/
+
+## Émilie Brunet
+- Exercise source: https://github.com/emilielbrunet/dart450/tree/master/Exercises/exercise04
+- Exercise website: https://emilielbrunet.github.io/dart450/Exercises/exercise04/index.html

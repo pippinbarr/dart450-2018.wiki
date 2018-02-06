@@ -54,3 +54,7 @@ Exercises are graded as either
 ## Emma Spellacy
 - Exercise source: https://github.com/espells/dart450/tree/master/exercises/exercise_04
 - Exercise Website: https://espells.github.io/dart450/exercises/exercise_04/
+
+## Sévan Belleau
+- Exercise source: https://github.com/seva7/dart450/tree/master/exercises/exercise_04
+- Exercise Website: https://seva7.github.io/dart450/exercises/exercise_04/

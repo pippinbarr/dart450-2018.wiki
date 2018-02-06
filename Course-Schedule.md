@@ -74,7 +74,7 @@
 
 ---
 
-## Week 4 – Tuesday, 30 January 2018
+## ~~Week 4 – Tuesday, 30 January 2018~~
 
 #### Discussion
 
@@ -105,21 +105,25 @@
 ## Week 5 – Tuesday, 6 February 2018
 
 #### Discussion
-Playfulness, productivity and work interfaces
+- [Week 05 discussion slides](https://pippinbarr.github.io/dart450-2018/slides/05-Abusive-design/)
 
+- Abusive design, dialogic design, game design
 
 #### Technical
+- [Week 05 Technical slides](https://pippinbarr.github.io/dart450-2018/slides/05-Loops-and-arrays/)
+
 * Loops and repetition
 * for and while loops in JavaScript
 * [.each()](http://api.jquery.com/jquery.each/) loops in jQuery
 * for loops and arrays
-* [setInterval()](https://www.w3schools.com/jsref/met_win_setinterval.asp) and requestAnimationFrame(https://developer.mozilla.org/en-US/docs/Web/API/window/requestAnimationFrame) for loops in time = animation
-* [blast.js](http://velocityjs.org/blast/) and [lettering.js](http://letteringjs.com/) for typography
+
+#### Assignments
+- [[Exercise 04]] due tonight before 11:59PM
+- [[Exercise 05]] due next week
+- [[Midterm Project]] is due next week on Friday! (Discuss this)
 
 #### References
-* Gaver, Bill (2009). [Designing for Homo Ludens (Still)](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56625). In Thomas Binder, Jonas Löwgren, Lone Malmborg, Eds. *(Re)Searching The Digital Bauhaus*
-* Gaver, Bill (2003). *[Ambiguity as a Resource for Design](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56633)*. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems.
-
+* Wilson, Douglas and Sicart, Miguel (2010). *[Now It's Personal: On Abusive Game Design](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56631)*. In Proceedings of FuturePlay 2010.
 
 ---
 
@@ -128,8 +132,7 @@ Playfulness, productivity and work interfaces
 ## [[Midterm Project]] is due on Friday the 16th at 11:59PM!
 
 #### Discussion
-Abusive design, dialogic design, game design
-
+Playfulness, productivity and work interfaces
 
 #### Technical
 * Return to functions to learn about parameters and returning
@@ -138,7 +141,8 @@ Abusive design, dialogic design, game design
 * Reviewing debugging (introducing the debugger)
 
 #### References
-* Wilson, Douglas and Sicart, Miguel (2010). *[Now It's Personal: On Abusive Game Design](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56631)*. In Proceedings of FuturePlay 2010.
+* Gaver, Bill (2009). [Designing for Homo Ludens (Still)](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56625). In Thomas Binder, Jonas Löwgren, Lone Malmborg, Eds. *(Re)Searching The Digital Bauhaus*
+* Gaver, Bill (2003). *[Ambiguity as a Resource for Design](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56633)*. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems.
 
 ---
 

@@ -50,3 +50,7 @@ Exercises are graded as either
 ## Émilie Brunet
 - Exercise source: https://github.com/emilielbrunet/dart450/tree/master/Exercises/exercise04
 - Exercise website: https://emilielbrunet.github.io/dart450/Exercises/exercise04/index.html
+
+## Emma Spellacy
+- Exercise source: https://github.com/espells/dart450/tree/master/exercises/exercise_04
+- Exercise Website: https://espells.github.io/dart450/exercises/exercise_04/

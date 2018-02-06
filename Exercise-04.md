@@ -56,5 +56,5 @@ Exercises are graded as either
 - Exercise Website: https://espells.github.io/dart450/exercises/exercise_04/
 
 ## Sévan Belleau
-- Exercise source: https://github.com/seva7/dart450/tree/master/exercises/exercise_04
-- Exercise Website: https://seva7.github.io/dart450/exercises/exercise_04/
+- Exercise source: https://github.com/seva7/dart450/tree/master/exercises/exercise04
+- Exercise Website: https://seva7.github.io/dart450/exercises/exercise04/

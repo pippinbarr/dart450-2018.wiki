@@ -58,3 +58,7 @@ Exercises are graded as either
 ## Sévan Belleau
 - Exercise source: https://github.com/seva7/dart450/tree/master/exercises/exercise04
 - Exercise Website: https://seva7.github.io/dart450/exercises/exercise04/
+
+## Gavin Park 
+- Exercise source: https://github.com/gavinpark/dart450/tree/master/exercises/exercise04
+- Exercise Website: https://gavinpark.github.io/dart450/exercises/exercise04/

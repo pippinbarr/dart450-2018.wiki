@@ -104,6 +104,8 @@
 
 ## Week 5 – Tuesday, 6 February 2018
 
+- Remembering the [[Midterm Project]]
+
 #### Discussion
 - [Week 05 discussion slides](https://pippinbarr.github.io/dart450-2018/slides/05-Abusive-design/)
 

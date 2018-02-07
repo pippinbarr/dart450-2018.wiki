@@ -76,5 +76,5 @@ Exercises are graded as either
 - Exercise website: https://laura-hdz.github.io/dart450/exercises/exercise04/
 
 ##Claudia Goyette
-- Exercise source: 
-- Exercise website:  
+- Exercise source: https://github.com/claudiagoyette/dart450/tree/master/exercises/exercise4
+- Exercise website: https://claudiagoyette.github.io/dart450/exercises/exercise4

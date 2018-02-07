@@ -71,3 +71,6 @@ Exercises are graded as either
 - Exercise source: http://github.com/jgarneaulevesque/dart450/tree/master/exercises/exercise04
 - Exercise website: http://jgarneaulevesque.github.io/dart450/exercises/exercise04
 
+##Laura Hernandez
+- Exercise source: https://github.com/Laura-Hdz/dart450/tree/master/exercises/exercise04
+- Exercise website: https://laura-hdz.github.io/dart450/exercises/exercise04/

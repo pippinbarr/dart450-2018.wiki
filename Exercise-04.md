@@ -62,3 +62,8 @@ Exercises are graded as either
 ## Gavin Park 
 - Exercise source: https://github.com/gavinpark/dart450/tree/master/exercises/exercise04
 - Exercise Website: https://gavinpark.github.io/dart450/exercises/exercise04/
+
+##Jonathan Béliveau
+- Exercise source: https://github.com/jonathan234/dart450/tree/master/exercises/exercise04
+- Exercise Website: https://jonathan234.github.io/dart450/exercises/exercise04/
+

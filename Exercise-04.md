@@ -67,3 +67,7 @@ Exercises are graded as either
 - Exercise source: https://github.com/jonathan234/dart450/tree/master/exercises/exercise04
 - Exercise Website: https://jonathan234.github.io/dart450/exercises/exercise04/
 
+##Jeanne Garneau-Lévesque
+- Exercise source: http://github.com/jgarneaulevesque/dart450/tree/master/exercises/exercise04
+- Exercise website: http://jgarneaulevesque.github.io/dart450/exercises/exercise04
+

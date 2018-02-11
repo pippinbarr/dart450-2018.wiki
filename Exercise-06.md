@@ -1,0 +1,34 @@
+# Admin
+
+__Assigned__: 13 February 2018, in class  
+__Due__: 27 February 2018, 11:59PM (That's two weeks!)  
+__Value__: 2.5% of final grade
+
+# Brief
+
+Using blast.js, create a simple webpage that is _playful_ in some way. (Much of the work many of you have done is already playful, but think about how playful approaches to "serious" or "productive" ideas in web design might change our experience of them.)
+
+The main objective here is to use blast.js, so the playfulness will probably revolve around characters/words/sentences/specific words behaving in unexpected/counter-intuitive ways.
+
+Remember to think fairly small to give yourself time to work on the [[Midterm Project]] as well!
+
+# Blast.js Template
+
+Here's a template web project that already includes blast.js so you don't have to go and download it etc.
+
+[blast_template.zip](https://github.com/pippinbarr/dart450-2018/blob/master/examples/week06/blast_template.zip)
+
+# Grading
+
+Exercises are not meant to be exhausting or stressful, but rather a chance to play with the technical and expressive possibilities of the programming learned in class.
+
+Exercises are graded as either
+
+* __Pass__: Genuine engagement with the concept of the exercise, effort made to use the technology creatively
+* __Fail__: Non submission, not-functional, or unacceptably minimal effort
+
+# Submissions
+
+## John Exampleperson
+- Exercise source: https://www.github.com/johnexampleperson/dart450/tree/master/exercises/exercise06/
+- Exercise webpage: https://johnexampleperson.github.io/dart450/exercises/exercise06/

@@ -23,7 +23,10 @@ __Due__: 6 February 2018, 11:59PM
 __Assigned__: 6 February 2018  
 __Due__: 13 February 2018, 11:59PM
 
-## Exercise 06
+## [[Exercise 06]] - Playful
+
+__Assigned__: 13 February 2018  
+__Due__: 27 February 2018, 11:59PM
 
 ## Exercise 07
 

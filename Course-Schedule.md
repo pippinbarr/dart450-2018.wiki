@@ -131,8 +131,6 @@
 
 ## Week 6 – Tuesday, 13 February 2018
 
-## [[Midterm Project]] is due on Friday the 16th at 11:59PM!
-
 #### Discussion
 Playfulness, productivity and work interfaces
 

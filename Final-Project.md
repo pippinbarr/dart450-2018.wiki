@@ -1,8 +1,8 @@
 # Final Project: Web Intervention
 
-**Pitch presentation due**: Tuesday, 6 March 2017, in class  
-**Final presentation due**: Tuesday, 17 April 2017, in class  
-**Final project due**: Tuesday, 1 May 2017, on this page  
+**Pitch presentation due**: Tuesday, 6 March 2018, in class  
+**Final presentation due**: Tuesday, 17 April 2018, in class  
+**Final project due**: Tuesday, 1 May 2018, on this page  
 **Grade:** This assignment is worth 50% of your final grade. 5% for the initial pitch and prototype and 45% for the final project itself (see the [Rubric](#rubric) for specific grading guidelines)
 
 ## Contents
@@ -31,7 +31,7 @@ Hypothetical starting points:
 
 ### Pitch presentation
 
-**In class on Tuesday, 6 March 2017**
+**In class on Tuesday, 6 March 2018**
 
 Create and deliver a roughly 5-minute presentation of your web intervention concept, the technologies you envisage using (libraries, approaches to the underlying code), and an early prototype/example/sketch of how the page might work (actually implemented or mocked up with a plan for code).
 
@@ -39,7 +39,7 @@ This presentation will be worth 5% of your total grade for the course.
 
 ### Final Presentation
 
-**In class on Tuesday, 17 April 2017**
+**In class on Tuesday, 17 April 2018**
 
 Create and deliver a roughly 5-minute presentation of your final project. This should most importantly include a demo of the project itself but also discussion of your user experience goals, development process, and perceived outcomes (e.g. a test run of your Artist's Statement).
 

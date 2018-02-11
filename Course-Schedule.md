@@ -102,7 +102,7 @@
 
 ---
 
-## Week 5 – Tuesday, 6 February 2018
+## ~~Week 5 – Tuesday, 6 February 2018~~
 
 - Remembering the [[Midterm Project]]
 
@@ -137,10 +137,16 @@
 Playfulness, productivity and work interfaces
 
 #### Technical
-* Return to functions to learn about parameters and returning
-* Technical review as needed
-* Reviewing good programming style review (mostly comments, layout, organisation)
-* Reviewing debugging (introducing the debugger)
+* Functions for organising code
+- Technical review (as needed)
+- Style review
+- Debugging
+- jQuery Plugins ([blast.js](http://velocityjs.org/blast/) and [lettering.js](http://letteringjs.com/) as examples)
+
+#### Assignments
+- [[Exercise 05]] is due tonight before 11:59PM
+- [[Exercise 06]] is due on Tuesday, 27 February 2018, 11:59PM
+- [[Midterm Project]] is due on Sunday, 25 February 2018, 11:59PM
 
 #### References
 * Gaver, Bill (2009). [Designing for Homo Ludens (Still)](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56625). In Thomas Binder, Jonas Löwgren, Lone Malmborg, Eds. *(Re)Searching The Digital Bauhaus*

@@ -139,7 +139,7 @@ Playfulness, productivity and work interfaces
 - Technical review (as needed)
 - Style review
 - Debugging
-- jQuery Plugins ([blast.js](http://velocityjs.org/blast/) and [lettering.js](http://letteringjs.com/) as examples)
+- jQuery Plugins ([blast.js](http://velocityjs.org/blast/) as an example)
 
 #### Assignments
 - [[Exercise 05]] is due tonight before 11:59PM

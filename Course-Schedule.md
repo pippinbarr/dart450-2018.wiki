@@ -145,6 +145,7 @@ Playfulness, productivity and work interfaces
 - [[Exercise 05]] is due tonight before 11:59PM
 - [[Exercise 06]] is due on Tuesday, 27 February 2018, 11:59PM
 - [[Midterm Project]] is due on Sunday, 25 February 2018, 11:59PM
+- [[Final Project]] starts now, the [Pitch Presentation](https://github.com/pippinbarr/dart450-2018/wiki/Final-Project#pitch-presentation) is due in class on Tuesday, 6 March 2018
 
 #### References
 * Gaver, Bill (2009). [Designing for Homo Ludens (Still)](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56625). In Thomas Binder, Jonas Löwgren, Lone Malmborg, Eds. *(Re)Searching The Digital Bauhaus*

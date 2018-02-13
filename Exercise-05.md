@@ -58,3 +58,7 @@ Exercise webpage: https://marcolamothe.github.io/dart450/exercices/exercice05/in
 ## Kathleen Capiral
 - Exercise source: https://github.com/kcapiral/dart450/tree/master/exercises/exercise05
 - Exercise website: https://kcapiral.github.io/dart450/exercises/exercise05/
+
+##Jeanne Garneau-Levesque
+- Exercise source: https://github.com/jgarneaulevesque/dart450/tree/master/exercises/exercise05
+-Exercise website: https://jgarneaulevesque.github.io/dart450/exercises/exercise05

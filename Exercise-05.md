@@ -50,3 +50,7 @@ Exercise webpage: https://marcolamothe.github.io/dart450/exercices/exercice05/in
 ## Claudia Goyette
 - Exercise source : https://github.com/claudiagoyette/dart450/tree/master/exercises/exercise5
 - Exercise website: https://claudiagoyette.github.io/dart450/exercises/exercise5/
+
+## Emilie Brunet
+- Exercise source: https://github.com/emilielbrunet/dart450/tree/master/Exercises/exercise05
+- Exercise website: https://emilielbrunet.github.io/dart450/Exercises/exercise05

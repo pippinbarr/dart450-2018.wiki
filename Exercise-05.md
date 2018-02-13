@@ -62,3 +62,7 @@ Exercise webpage: https://marcolamothe.github.io/dart450/exercices/exercice05/in
 ## Jeanne Garneau-Levesque
 - Exercise source: https://github.com/jgarneaulevesque/dart450/tree/master/exercises/exercise05
 - Exercise website: https://jgarneaulevesque.github.io/dart450/exercises/exercise05
+
+## Gavin Park 
+- Exercise source: https://github.com/gavinpark/dart450/tree/master/exercises/exercise05
+- Exercise website: https://gavinpark.github.io/dart450/exercises/exercise05

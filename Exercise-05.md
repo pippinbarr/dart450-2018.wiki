@@ -54,3 +54,7 @@ Exercise webpage: https://marcolamothe.github.io/dart450/exercices/exercice05/in
 ## Emilie Brunet
 - Exercise source: https://github.com/emilielbrunet/dart450/tree/master/Exercises/exercise05
 - Exercise website: https://emilielbrunet.github.io/dart450/Exercises/exercise05
+
+## Kathleen Capiral
+- Exercise source: https://github.com/kcapiral/dart450/tree/master/exercises/exercise05
+- Exercise website: https://kcapiral.github.io/dart450/exercises/exercise05/

@@ -38,3 +38,7 @@ Exercise webpage: https://marcolamothe.github.io/dart450/exercices/exercice05/in
 ## Kevin Lam
 - Exercise source: https://github.com/kevglam/dart450/tree/master/exercises/exercise05
 - Exercise website: https://kevglam.github.io/dart450/exercises/exercise05/
+
+## Emma Spellacy
+- Exercise source: https://github.com/espells/dart450/tree/master/exercises/exercise_05
+- Exercise website: https://espells.github.io/dart450/exercises/exercise_05/

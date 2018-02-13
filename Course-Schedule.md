@@ -132,10 +132,12 @@
 ## Week 6 – Tuesday, 13 February 2018
 
 #### Discussion
-Playfulness, productivity and work interfaces
+- [Week 06 discussion slides](https://pippinbarr.github.io/dart450-2018/slides/06-Homo-ludens/)
+- Playfulness, productivity and work interfaces
 
 #### Technical
-* Functions for organising code
+- [Week 06 technical slides](https://pippinbarr.github.io/dart450-2018/slides/06-Functions-style-debugging-plugins/)
+- Functions for organising code
 - Technical review (as needed)
 - Style review
 - Debugging

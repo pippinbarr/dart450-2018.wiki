@@ -42,3 +42,7 @@ Exercise webpage: https://marcolamothe.github.io/dart450/exercices/exercice05/in
 ## Emma Spellacy
 - Exercise source: https://github.com/espells/dart450/tree/master/exercises/exercise_05
 - Exercise website: https://espells.github.io/dart450/exercises/exercise_05/
+
+## Victor Le
+- Exercise source: https://github.com/victordhb/dart450/tree/master/exercises/exercise_05
+- Exercise website: https://victordhb.github.io/dart450/exercises/exercise_05/

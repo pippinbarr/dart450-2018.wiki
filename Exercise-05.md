@@ -45,4 +45,4 @@ Exercise webpage: https://marcolamothe.github.io/dart450/exercices/exercice05/in
 
 ## Victor Le
 - Exercise source: https://github.com/victordhb/dart450/tree/master/exercises/exercise_05
-- Exercise website: https://victordhb.github.io/dart450/exercises/exercise_05/
+- Exercise website: https://victordhb.github.io/dart450/exercises/exercise_05/index.html

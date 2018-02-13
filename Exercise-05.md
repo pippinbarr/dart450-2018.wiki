@@ -45,7 +45,7 @@ Exercise webpage: https://marcolamothe.github.io/dart450/exercices/exercice05/in
 
 ## Victor Le
 - Exercise source: https://github.com/VictorDHB/dart450/tree/master/exercises/exercise05
-- Exercise website: https://victorDHB.github.io/dart450/exercises/exercise_05/
+- Exercise website: https://victordhb.github.io/dart450/exercises/exercise05/index.html
 
 ## Claudia Goyette
 - Exercise source : https://github.com/claudiagoyette/dart450/tree/master/exercises/exercise5

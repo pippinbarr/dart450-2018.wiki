@@ -66,3 +66,7 @@ Exercise webpage: https://marcolamothe.github.io/dart450/exercices/exercice05/in
 ## Gavin Park 
 - Exercise source: https://github.com/gavinpark/dart450/tree/master/exercises/exercise05
 - Exercise website: https://gavinpark.github.io/dart450/exercises/exercise05
+
+## Jonathan Béliveau 
+- Exercise source: https://github.com/jonathan234/dart450/tree/master/exercises/exercise05
+- Exercise website: https://jonathan234.github.io/dart450/exercises/exercise05

@@ -84,3 +84,6 @@ Friday, 16 February 2018, 11:59PM
 ### Jane Donne
 * **Repository folder:** http://www.github.com/janedonne/dart450/midterm/
 * **Website:** http://janedonne.github.io/dart450/midterm/
+## Kevin Lam
+* **Repository folder:** https://github.com/kevglam/dart450/tree/master/exercises/midterm
+* **Website:** https://kevglam.github.io/dart450/exercises/midterm/

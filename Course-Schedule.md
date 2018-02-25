@@ -172,6 +172,12 @@
 * [annyang!](https://www.talater.com/annyang/)
 * Simple JavaScript Audio
 
+#### Assignments
+- [[Exercise 06]] is due tonight before 11:59PM
+- Exercise 07 will be assigned next week so you have more time to work on your pitch
+- [[Final Project]] is officially running
+- The Final Project [Pitch Presentation](https://github.com/pippinbarr/dart450-2018/wiki/Final-Project#pitch-presentation) is due in class next week on Tuesday, 6 March 2018
+
 #### References
 * Pierce, James and Paulos, Eric (2014). *[Counterfunctional Things](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56632)*. Proceedings of the 2014 conference on Designing interactive systems.
 * Dunne, Anthony (1999). [The Post-Optimal Object](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56628). *Hertzian Tales*. MIT Press.

@@ -93,5 +93,5 @@ Friday, 16 February 2018, 11:59PM
 * **Website:** https://jgarneaulevesque.github.io/dart450/exercises/Midterm
 
 ## Sévan Belleau
-* **Repository folder:** http://www.github.com/seva7/dart450/midterm/
-* **Website:** http://seva7.github.io/dart450/midterm/
+* **Repository folder:** https://github.com/seva7/dart450/tree/master/exercises/midterm
+* **Website:** http://seva7.github.io/dart450/exercises/Midterm

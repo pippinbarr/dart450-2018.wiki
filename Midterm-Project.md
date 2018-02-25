@@ -87,3 +87,7 @@ Friday, 16 February 2018, 11:59PM
 ## Kevin Lam
 * **Repository folder:** https://github.com/kevglam/dart450/tree/master/exercises/midterm
 * **Website:** https://kevglam.github.io/dart450/exercises/midterm/
+
+## Jeanne Garneau-Lévesque
+* **Repository folder:** https://github.com/jgarneaulevesque/dart450/tree/master/Midterm
+* **Website:** https://jgarneaulevesque.github.io/dart450/exercises/Midterm

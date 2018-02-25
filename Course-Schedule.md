@@ -129,7 +129,7 @@
 
 ---
 
-## Week 6 – Tuesday, 13 February 2018
+## ~~Week 6 – Tuesday, 13 February 2018~~
 
 #### Discussion
 - [Week 06 discussion slides](https://pippinbarr.github.io/dart450-2018/slides/06-Homo-ludens/)
@@ -161,15 +161,15 @@
 
 ## Week 7 – Tuesday, 27 February 2018
 
-
 #### Discussion
-Counter-functional things, doing the "wrong" thing in interesting ways
-
+- [Week 07 discussion slides](https://pippinbarr.github.io/dart450-2018/slides/07-Counterfunctional-things/)
+- Counter-functional things, doing the "wrong" thing in interesting ways
 
 #### Technical
+- [Week 07 technical slides](https://pippinbarr.github.io/dart450-2018/slides/07-Hearing-voices/)
 * Introduction to libraries
-* [annyang!](https://www.talater.com/annyang/)
 * [ResponsiveVoice](https://responsivevoice.org/)
+* [annyang!](https://www.talater.com/annyang/)
 * Simple JavaScript Audio
 
 #### References

@@ -119,3 +119,7 @@ Friday, 16 February 2018, 11:59PM
 ## Gavin Park
 * **Repository Folder:** https://github.com/gavinpark/dart450/tree/master/Projects/project01/index.html
 * **Website:** https://gavinpark.github.io/dart450/Projects/project01/index.html
+
+## Claudia Goyette
+* **Repository Folder:** https://github.com/claudiagoyette/dart450/tree/master/midterm/index.html
+* **Website:** https://claudiagoyette.github.io/dart450/midterm/index.html

@@ -99,3 +99,7 @@ Friday, 16 February 2018, 11:59PM
 ## Kathleen Capiral
 * **Repository folder:** https://github.com/kcapiral/dart450/tree/master/midterm
 * **Website:** https://kcapiral.github.io/dart450/midterm/
+
+## Marc-Olivier Lamothe
+* **Repository folder:** https://github.com/marcolamothe/dart450/tree/master/exercices/midterm
+* **Website:** https://marcolamothe.github.io/dart450/exercices/midterm/index.html

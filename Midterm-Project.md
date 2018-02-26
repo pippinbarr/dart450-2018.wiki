@@ -117,5 +117,5 @@ Friday, 16 February 2018, 11:59PM
 * **Website:** https://emilielbrunet.github.io/dart450/midterm/index.html
 
 ## Gavin Park
-* **Repository Folder:** https://github.com/gavinpark/dart450/tree/master/Projects/Project01/index.html
-* **Website:** https://gavinpark.github.io/dart450/Projects/Project01/index.html
+* **Repository Folder:** https://github.com/gavinpark/dart450/tree/master/Projects/project01/index.html
+* **Website:** https://gavinpark.github.io/dart450/Projects/project01/index.html

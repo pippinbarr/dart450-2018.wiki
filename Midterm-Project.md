@@ -95,3 +95,7 @@ Friday, 16 February 2018, 11:59PM
 ## Sévan Belleau
 * **Repository folder:** https://github.com/seva7/dart450/tree/master/exercises/midterm
 * **Website:** http://seva7.github.io/dart450/exercises/midterm
+
+## Kathleen Capiral
+* **Repository folder:** https://github.com/kcapiral/dart450/tree/master/midterm
+* **Website:** https://kcapiral.github.io/dart450/midterm/

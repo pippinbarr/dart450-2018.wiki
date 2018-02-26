@@ -121,5 +121,5 @@ Friday, 16 February 2018, 11:59PM
 * **Website:** https://gavinpark.github.io/dart450/Projects/project01/index.html
 
 ## Claudia Goyette
-* **Repository Folder:** https://github.com/claudiagoyette/dart450/tree/master/midterm_final/index.html
-* **Website:** https://claudiagoyette.github.io/dart450/midterm_final/index.html
+* **Repository Folder:** https://github.com/claudiagoyette/dart450/tree/master/Midterm_final
+* **Website:** https://claudiagoyette.github.io/dart450/Midterm_final/index.html

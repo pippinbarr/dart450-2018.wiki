@@ -122,4 +122,4 @@ Friday, 16 February 2018, 11:59PM
 
 ## Claudia Goyette
 * **Repository Folder:** https://github.com/claudiagoyette/dart450/tree/master/midterm/index.html
-* **Website:** https://claudiagoyette.github.io/dart450/midterm/index.html
+* **Website:** https://claudiagoyette.github.io/dart450/midterm_final/index.html

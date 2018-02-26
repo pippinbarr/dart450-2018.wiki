@@ -111,3 +111,7 @@ Friday, 16 February 2018, 11:59PM
 ## Jonathan Béliveau
 * **Repository Folder:** https://github.com/jonathan234/dart450/tree/master/midterm
 * **Website:** https://jonathan234.github.io/dart450/midterm/
+
+## Emilie Brunet
+* **Repository Folder:** https://github.com/emilielbrunet/dart450/tree/master/midterm/index.html
+* **Website:** https://emilielbrunet.github.io/dart450/midterm/index.html

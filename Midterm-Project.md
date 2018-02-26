@@ -107,3 +107,7 @@ Friday, 16 February 2018, 11:59PM
 ## Emma Spellacy
 * **Repository Folder:** https://github.com/espells/dart450/tree/master/midterm
 * **Website:** https://espells.github.io/dart450/midterm/
+
+## Jonathan Béliveau
+* **Repository Folder:** https://github.com/jonathan234/dart450/tree/master/midterm
+* **Website:** https://jonathan234.github.io/dart450/midterm/

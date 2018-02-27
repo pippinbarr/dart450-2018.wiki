@@ -123,3 +123,7 @@ Friday, 16 February 2018, 11:59PM
 ## Claudia Goyette
 * **Repository Folder:** https://github.com/claudiagoyette/dart450/tree/master/Midterm_final
 * **Website:** https://claudiagoyette.github.io/dart450/Midterm_final/index.html
+
+## Laura Hernandez
+* **Repository Folder:** https://github.com/Laura-Hdz/dart450/tree/master/midterm
+* **Website:** https://laura-hdz.github.io/dart450/midterm/

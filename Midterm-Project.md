@@ -129,5 +129,5 @@ Friday, 16 February 2018, 11:59PM
 * **Website:** https://laura-hdz.github.io/dart450/midterm/
 
 ## Victor Le
-* **Repository folder:** https://github.com/victordhb/dart450/tree/master/exercises/midterm
-* **Website:** https://victordhb.github.io/dart450/exercises/midterm/
+* **Repository folder:** https://github.com/victordhb/dart450/tree/master/midterm
+* **Website:** https://victordhb.github.io/dart450/midterm/

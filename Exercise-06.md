@@ -49,6 +49,6 @@ Exercises are graded as either
 - Exercise source: https://github.com/espells/dart450/tree/master/exercises/exercise_06
 - Exercise webpage: https://espells.github.io/dart450/exercises/exercise_06/
 
-##Jeanne Garneau-Levesque
+## Jeanne Garneau-Levesque
 - Exercise source: https://github.com/jgarneaulevesque/dart450/tree/master/exercises/exercise06
 - Exercise webpage: https://jgarneaulevesque.github.io/dart450/exercises/exercise06/index.html

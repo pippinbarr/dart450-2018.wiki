@@ -18,7 +18,7 @@
 
 **Create a web intervention.** 
 
-Drawing on the literature we've reviewed in class (as well as your own research), develop and implement a concept for a webpage that can be considered a "web intervention", specifically an intervention into conventional understandings of the web. This page should thus be readable as an interactive critique of/engagement with some aspect of conventional web design, aesthetics, functionality, cultural usage, etc. In order words, the page should both *surprise us* and lead us to *think* about the web we know.
+Drawing on the ideas we've reviewed in class (as well as your own research), develop and implement a concept for a webpage that can be considered a "web intervention", specifically an intervention into conventional understandings of the web. This page should thus be readable as an interactive critique of/engagement with some aspect of conventional web design, aesthetics, functionality, cultural usage, etc. In order words, the page should both *surprise us* and lead us to *think* about the web we know.
 
 This project may be completed **individually or in teams of two**.
 
@@ -99,7 +99,7 @@ TBD.
 
 (Your submission will be considered final as of the final submission time and Pippin will download all the projects in their current state at that point.)
 
-### How to register your project
+### How to submit your project
 
 1. On this page in the "Projects" section below, following the format indicated, add
   * Your name

@@ -42,5 +42,5 @@ Exercises are graded as either
 - Exercise webpage: https://emilielbrunet.github.io/dart450/Exercises/exercise06/index.html
 
 ## Gavin Park 
-- Exercise source: https://github.com/gavinpark/dart450/tree/master/Exercises/exercise06
-- Exercise webpage: https://gavinpark.github.io/dart450/Exercises/exercise06/index.html
+- Exercise source: https://github.com/gavinpark/dart450/tree/master/exercises/exercise06
+- Exercise webpage: https://gavinpark.github.io/dart450/exercises/exercise06/index.html

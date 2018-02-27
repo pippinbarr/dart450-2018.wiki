@@ -32,3 +32,7 @@ Exercises are graded as either
 ## John Exampleperson
 - Exercise source: https://www.github.com/johnexampleperson/dart450/tree/master/exercises/exercise06/
 - Exercise webpage: https://johnexampleperson.github.io/dart450/exercises/exercise06/
+
+## Marc-Olivier Lamothe
+- Exercise source: https://github.com/marcolamothe/dart450/tree/master/exercices/exercice06
+- Exercise webpage: https://marcolamothe.github.io/dart450/exercices/exercice06/index.html

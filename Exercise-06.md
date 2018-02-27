@@ -44,3 +44,7 @@ Exercises are graded as either
 ## Gavin Park 
 - Exercise source: https://github.com/gavinpark/dart450/tree/master/exercises/exercise06
 - Exercise webpage: https://gavinpark.github.io/dart450/exercises/exercise06/index.html
+
+## Emma Spellacy
+- Exercise source: https://github.com/espells/dart450/tree/master/exercises/exercise_06
+- Exercise webpage: https://espells.github.io/dart450/exercises/exercise_06/

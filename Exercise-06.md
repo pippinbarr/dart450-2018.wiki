@@ -52,3 +52,7 @@ Exercises are graded as either
 ## Jeanne Garneau-Levesque
 - Exercise source: https://github.com/jgarneaulevesque/dart450/tree/master/exercises/exercise06
 - Exercise webpage: https://jgarneaulevesque.github.io/dart450/exercises/exercise06/index.html
+
+## Victor Le
+- Exercise source: https://github.com/victorDHB/dart450/tree/master/exercises/exercise06
+- Exercise webpage: https://victordhb.github.io/dart450/exercises/exercise06/index.html

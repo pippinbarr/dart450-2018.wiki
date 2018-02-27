@@ -113,7 +113,7 @@ Friday, 16 February 2018, 11:59PM
 * **Website:** https://jonathan234.github.io/dart450/midterm/
 
 ## Emilie Brunet
-* **Repository Folder:** https://github.com/emilielbrunet/dart450/tree/master/midterm/index.html
+* **Repository Folder:** https://github.com/emilielbrunet/dart450/tree/master/midterm/
 * **Website:** https://emilielbrunet.github.io/dart450/midterm/index.html
 
 ## Gavin Park

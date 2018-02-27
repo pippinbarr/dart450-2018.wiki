@@ -36,3 +36,7 @@ Exercises are graded as either
 ## Marc-Olivier Lamothe
 - Exercise source: https://github.com/marcolamothe/dart450/tree/master/exercices/exercice06
 - Exercise webpage: https://marcolamothe.github.io/dart450/exercices/exercice06/index.html
+
+## Émilie Brunet
+- Exercise source: https://github.com/emilielbrunet/dart450/tree/master/Exercises/exercise06
+- Exercise webpage: https://emilielbrunet.github.io/dart450/Exercises/exercise06/index.html

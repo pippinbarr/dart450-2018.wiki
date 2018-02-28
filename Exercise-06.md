@@ -56,3 +56,7 @@ Exercises are graded as either
 ## Victor Le
 - Exercise source: https://github.com/victorDHB/dart450/tree/master/exercises/exercise06
 - Exercise webpage: https://victordhb.github.io/dart450/exercises/exercise06/index.html
+
+## Laura Hernandez
+- Exercise source: https://github.com/Laura-Hdz/dart450/tree/master/exercises/exercise06
+- Exercise webpage: https://laura-hdz.github.io/dart450/exercises/exercise06/

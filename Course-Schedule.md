@@ -159,7 +159,7 @@
 
 ---
 
-## Week 7 – Tuesday, 27 February 2018
+## ~~Week 7 – Tuesday, 27 February 2018~~
 
 #### Discussion
 - [Week 07 discussion slides](https://pippinbarr.github.io/dart450-2018/slides/07-Counterfunctional-things/)

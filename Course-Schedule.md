@@ -189,7 +189,7 @@
 
 ## Week 8 – Tuesday, 6 March 2018
 
-## [Final Project Pitch](https://github.com/pippinbarr/dart450_class/wiki/Assignment-02#pitch-presentation) is due today
+## [Final Project Pitch](https://github.com/pippinbarr/dart450-2018/wiki/Final-Project#pitch-presentation) is due today
 
 #### Presentations
 * Students present their pitches for their final project

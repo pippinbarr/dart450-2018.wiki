@@ -194,6 +194,20 @@
 #### Presentations
 * Students present their pitches for their final project
 
+#### Post-Midterm
+* Overall
+  - Definitely working on intervention-oriented projects, which is great - fun ideas
+  - Everything actually worked!
+  - Definitely room for greater sophistication, practice will help, studio will help, office hours will help
+* Easy ways to get a higher grade for the final project:
+  - Add a comment at the top of the script file that explains your code
+  - Add more comments than you think you need
+  - Commit your work to GitHub every time you make some progress
+  - When committing, always write a brief but explanatory message about it
+  - Write the Artist's Statement
+  - Attribute code you find on the web/elsewhere
+  - Get help during studio and office hours (especially to work on more ambitious ideas)
+
 #### Technical
 
 - [Week 08 Examples in ZIP file](https://github.com/pippinbarr/dart450-2018/raw/master/examples/week08.zip)

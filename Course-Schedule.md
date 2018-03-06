@@ -193,11 +193,13 @@
 
 #### Presentations
 * Students present their pitches for their final project
-* Class critique
 
 #### Technical
+
+- [Week 08 Examples in ZIP file](https://github.com/pippinbarr/dart450-2018/raw/master/examples/week08.zip)
+
+* Combining ideas
 * [Gibber.js](http://charlie-roberts.com/gibber/)
-* [Flocking.js](http://flockingjs.org/)
 * [Microphone input](https://ourcodeworld.com/articles/read/413/how-to-create-a-volume-meter-measure-the-sound-level-in-the-browser-with-javascript)
 
 ---

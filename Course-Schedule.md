@@ -231,6 +231,13 @@ Materialising design
 * Requests
 
 
+#### Assignments
+- [[Exercise 07]] is due on Tuesday, 20 March 2018, 11:59PM (Yes, there is no class that week, all the more reason to practice!)
+- [[Exercise 08]] is due on Tuesday, 27 March 2018, 11:59PM
+- [[Final Project]] is ongoing
+
+
+
 #### (Things to read)
 * Disalvo, Carl (2012). Chapter 1: Design and Agonism. In *[Adversarial Design](http://0-lib.myilibrary.com.mercury.concordia.ca/?id=359432)*. MIT Press.
 * Auger, James (2013). [Speculative Design: Crafting the Speculation](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56626). *Digital Creativity*, 24(1).

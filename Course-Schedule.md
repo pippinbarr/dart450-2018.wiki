@@ -246,6 +246,10 @@ Materialising design
 
 ## Pippin is at the Game Developer's Conference 2018 from Monday, 19 March to Friday 23 March, so there is no class this week. We will have a make-up class.
 
+#### Assignments
+- [[Exercise 07]] is due tonight by 11:59PM.
+- [[Final Project]] is ongoing
+
 ---
 
 ## Week 10 – Tuesday, 27 March 2018
@@ -258,6 +262,11 @@ Algorithm culture, automated culture
 * [Animate on Scroll](https://github.com/michalsnik/aos)
 * [ScrollReveal](https://github.com/jlmakes/scrollreveal)
 * Requests
+
+#### Assignments
+- [[Exercise 08]] is due tonight by 11:59PM
+- [[Final Project]] is ongoing
+
 
 #### References
 * Bridle, James (2017). *[There is something wrong on the internet](https://medium.com/@jamesbridle/something-is-wrong-on-the-internet-c39c471271d2)*

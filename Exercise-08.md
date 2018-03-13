@@ -1,0 +1,24 @@
+# Admin
+
+__Assigned__: 20 March 2018, in class  
+__Due__: 27 March 2018, 11:59PM
+__Value__: 2.5% of final grade
+
+# Brief
+
+Use any library we have looked at (or a new library you have found and conquered) to make a prototype of a specific interactive part of your final project. This interaction must be significantly different from [[Exercise 07]].
+
+# Grading
+
+Exercises are not meant to be exhausting or stressful, but rather a chance to play with the technical and expressive possibilities of the programming learned in class.
+
+Exercises are graded as either
+
+* __Pass__: Genuine engagement with the concept of the exercise, effort made to use the technology creatively
+* __Fail__: Non submission, not-functional, or unacceptably minimal effort
+
+# Submissions
+
+## Joan Exampleperson
+- Exercise source: https://www.github.com/joanexampleperson/dart450/tree/master/exercises/exercise06/
+- Exercise webpage: https://joanexampleperson.github.io/dart450/exercises/exercise06/

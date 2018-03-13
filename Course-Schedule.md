@@ -259,6 +259,8 @@ Algorithm culture, automated culture
 
 
 #### Technical
+- [Week 09 Examples in a ZIP file](https://github.com/pippinbarr/dart450-2018/raw/master/examples/week09.zip)
+
 * [Animate on Scroll](https://github.com/michalsnik/aos)
 * [ScrollReveal](https://github.com/jlmakes/scrollreveal)
 * Requests

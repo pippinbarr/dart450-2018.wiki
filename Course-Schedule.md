@@ -187,7 +187,7 @@
 
 ---
 
-## Week 8 – Tuesday, 6 March 2018
+## ~~Week 8 – Tuesday, 6 March 2018~~
 
 ## [Final Project Pitch](https://github.com/pippinbarr/dart450-2018/wiki/Final-Project#pitch-presentation) is due today
 
@@ -222,15 +222,16 @@
 ## Week 9 – Tuesday, 13 March 2018
 
 #### Discussion
-Adversarial design, politics in interactivity
+Materialising design
 
 
 #### Technical
 * [jQuery UI](http://jqueryui.com/)
+* Scrolling
 * Requests
 
 
-#### References
+#### (Things to read)
 * Disalvo, Carl (2012). Chapter 1: Design and Agonism. In *[Adversarial Design](http://0-lib.myilibrary.com.mercury.concordia.ca/?id=359432)*. MIT Press.
 * Auger, James (2013). [Speculative Design: Crafting the Speculation](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56626). *Digital Creativity*, 24(1).
 

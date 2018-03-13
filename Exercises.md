@@ -28,6 +28,9 @@ __Due__: 13 February 2018, 11:59PM
 __Assigned__: 13 February 2018  
 __Due__: 27 February 2018, 11:59PM
 
-## Exercise 07
+## [[Exercise 07]] - Project Prototyping
+
+__Assigned__: 13 March 2018  
+__Due__: 20 March 2018, 11:59PM
 
 ## Exercise 08

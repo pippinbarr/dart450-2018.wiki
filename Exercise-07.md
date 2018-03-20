@@ -30,3 +30,8 @@ Exercises are graded as either
 ## Kevin Lam
 - Exercise source: https://github.com/kevglam/dart450/tree/master/exercises/exercise07
 - Exercise website: https://kevglam.github.io/dart450/exercises/exercise07/
+
+## Emma Spellacy
+- Exercise source: https://github.com/espells/dart450/tree/master/exercises/exercise_07
+- Exercise website: https://espells.github.io/dart450/exercises/exercise_07/
+

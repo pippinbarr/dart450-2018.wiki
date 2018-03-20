@@ -35,3 +35,6 @@ Exercises are graded as either
 - Exercise source: https://github.com/espells/dart450/tree/master/exercises/exercise_07
 - Exercise website: https://espells.github.io/dart450/exercises/exercise_07/
 
+## Jeanne Garneau-Lévesque
+- Exercise source: https://github.com/jgarneaulevesque/dart450/tree/master/exercises/exercise07
+- Exercise website: https://jgarneaulevesque.github.io/dart450/exercises/exercise07

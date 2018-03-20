@@ -26,3 +26,7 @@ Exercises are graded as either
 ## Marc-Olivier Lamothe
 - Exercise source: https://github.com/marcolamothe/dart450/tree/master/exercices/exercice07
 - Exercise webpage: https://marcolamothe.github.io/dart450/exercices/exercice07/index.html
+
+## Kevin Lam
+- Exercise source: https://github.com/kevglam/dart450/tree/master/exercises/exercise07
+- Exercise website: https://kevglam.github.io/dart450/exercises/exercise07/

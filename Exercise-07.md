@@ -58,3 +58,7 @@ Exercises are graded as either
 ## Victor Le
 - Exercise source: https://github.com/victordhb/dart450/tree/master/exercises/exercise07
 - Exercise website: https://victordhb.github.io/dart450/exercises/exercise07/index.html
+
+## Claudia Goyette
+- Exercise source: https://github.com/claudiagoyette/dart450/tree/master/exercises/exercise7
+- Exercise website: https://claudiagoyette.github.io/dart450/exercises/exercise7/index.html

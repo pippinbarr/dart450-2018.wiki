@@ -46,3 +46,7 @@ Exercises are graded as either
 ## Sévan Belleau
 - Exercise source: https://github.com/seva7/dart450/tree/master/exercises/exercise07
 - Exercise website: https://seva7.github.io/dart450/exercises/exercise07/
+
+## Laura Hernandez
+- Exercise source: https://github.com/Laura-Hdz/dart450/tree/master/exercises/exercise07
+- Exercise website: https://laura-hdz.github.io/dart450/exercises/exercise07/

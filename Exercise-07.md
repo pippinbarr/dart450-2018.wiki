@@ -50,3 +50,7 @@ Exercises are graded as either
 ## Laura Hernandez
 - Exercise source: https://github.com/Laura-Hdz/dart450/tree/master/exercises/exercise07
 - Exercise website: https://laura-hdz.github.io/dart450/exercises/exercise07/
+
+## Kathleen Capiral
+- Exercise source: https://github.com/kcapiral/dart450/tree/master/master/exercises/exercise07
+- Exercise website: https://kcapiral.github.io/dart450/exercises/exercise07/index.html

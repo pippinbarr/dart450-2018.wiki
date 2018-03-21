@@ -52,5 +52,5 @@ Exercises are graded as either
 - Exercise website: https://laura-hdz.github.io/dart450/exercises/exercise07/
 
 ## Kathleen Capiral
-- Exercise source: https://github.com/kcapiral/dart450/tree/master/master/exercises/exercise07
+- Exercise source: https://github.com/kcapiral/dart450/tree/master/exercises/exercise07
 - Exercise website: https://kcapiral.github.io/dart450/exercises/exercise07/index.html

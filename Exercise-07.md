@@ -54,3 +54,7 @@ Exercises are graded as either
 ## Kathleen Capiral
 - Exercise source: https://github.com/kcapiral/dart450/tree/master/exercises/exercise07
 - Exercise website: https://kcapiral.github.io/dart450/exercises/exercise07/index.html
+
+## Victor Le
+- Exercise source: https://github.com/victordhb/dart450/tree/master/exercises/exercise07
+- Exercise website: https://victordhb.github.io/dart450/exercises/exercise07/index.html

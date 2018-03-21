@@ -44,5 +44,5 @@ Exercises are graded as either
 - Exercise website: https://emilielbrunet.github.io/dart450/Exercises/exercise07/
 
 ## Sévan Belleau
-- Exercise source: https://github.com/seva7/dart450/tree/master/Exercises/exercise07
-- Exercise website: https://seva7.github.io/dart450/Exercises/exercise07/
+- Exercise source: https://github.com/seva7/dart450/tree/master/exercises/exercise07
+- Exercise website: https://seva7.github.io/dart450/exercises/exercise07/

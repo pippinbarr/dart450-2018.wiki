@@ -22,3 +22,7 @@ Exercises are graded as either
 ## Joan Exampleperson
 - Exercise source: https://www.github.com/joanexampleperson/dart450/tree/master/exercises/exercise06/
 - Exercise webpage: https://joanexampleperson.github.io/dart450/exercises/exercise06/
+
+## Kathleen Capiral
+- Exercise source: https://github.com/kcapiral/dart450/tree/master/exercises/exercise08
+- Exercise webpage: https://kcapiral.github.io/dart450/exercises/exercise08/index.html

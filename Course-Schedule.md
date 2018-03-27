@@ -219,7 +219,7 @@
 
 ---
 
-## Week 9 – Tuesday, 13 March 2018
+## ~~Week 9 – Tuesday, 13 March 2018~~
 
 #### Discussion
 Materialising design
@@ -246,7 +246,7 @@ Materialising design
 
 ---
 
-## Pippin is at the Game Developer's Conference 2018 from Monday, 19 March to Friday 23 March, so there is no class this week. We will have a make-up class.
+## ~~Pippin is at the Game Developer's Conference 2018 from Monday, 19 March to Friday 23 March, so there is no class this week. We will have a make-up class.~~
 
 #### Assignments
 - [[Exercise 07]] is due tonight by 11:59PM.
@@ -256,34 +256,20 @@ Materialising design
 
 ## Week 10 – Tuesday, 27 March 2018
 
-#### Discussion
-Algorithm culture, automated culture
-
-
 #### Technical
 
-* [Animate on Scroll](https://github.com/michalsnik/aos)
-* [ScrollReveal](https://github.com/jlmakes/scrollreveal)
-* Requests
+* JSON
+* Geocoding
 
 #### Assignments
-- [[Exercise 08]] is due tonight by 11:59PM
 - [[Final Project]] is ongoing
-
-
-#### References
-* Bridle, James (2017). *[There is something wrong on the internet](https://medium.com/@jamesbridle/something-is-wrong-on-the-internet-c39c471271d2)*
-* Mordvintsev, Alexander and Olah, Christophe and Tyke, Mike (2015). *[Inceptionism: Going Deeper into Neural Networks](https://research.googleblog.com/2015/06/inceptionism-going-deeper-into-neural.html)*.
-* [Sunspring](https://www.youtube.com/watch?v=LY7x2Ihqjmc) (Movie with AI-generated script)
-
-
 
 ---
 
 ## Week 11 – Tuesday, 3 April 2018
 
-#### Discussion?
-Time, speed, efficiency
+#### Discussion
+Algorithm culture, automated culture
 
 #### Technical
 * [tracking.js](https://trackingjs.com/)
@@ -291,7 +277,10 @@ Time, speed, efficiency
 * [[Final Project]] support
 
 #### References
-* Lars Hallnas and Jonas Redstrom (2001). [Slow Technology: Designing for Reflection](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56630). *Personal and Ubiquitous Computing* archive, Volume 5 Issue 3. 
+* Bridle, James (2017). *[There is something wrong on the internet](https://medium.com/@jamesbridle/something-is-wrong-on-the-internet-c39c471271d2)*
+* Mordvintsev, Alexander and Olah, Christophe and Tyke, Mike (2015). *[Inceptionism: Going Deeper into Neural Networks](https://research.googleblog.com/2015/06/inceptionism-going-deeper-into-neural.html)*.
+* [Sunspring](https://www.youtube.com/watch?v=LY7x2Ihqjmc) (Movie with AI-generated script)
+
 
 ---
 
@@ -300,6 +289,9 @@ Time, speed, efficiency
 #### Technical
 * Requests
 * [[Final Project]] support
+
+#### References
+* Lars Hallnas and Jonas Redstrom (2001). [Slow Technology: Designing for Reflection](http://reserves.concordia.ca/ares/ares.dll?Action=10&Type=10&Value=56630). *Personal and Ubiquitous Computing* archive, Volume 5 Issue 3. 
 
 ---
 

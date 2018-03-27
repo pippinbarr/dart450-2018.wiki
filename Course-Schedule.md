@@ -270,7 +270,7 @@ Materialising design
 
 ## Week 11 – Tuesday, 3 April 2018
 
-#### Discussion
+#### Discussion?
 Algorithm culture, automated culture
 
 #### Technical
@@ -287,6 +287,9 @@ Algorithm culture, automated culture
 ---
 
 ## Week 12 – Tuesday, 10 April 2018
+
+#### Discussion?
+* Time, slowness
 
 #### Technical
 * Requests

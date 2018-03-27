@@ -62,3 +62,7 @@ Exercises are graded as either
 ## Claudia Goyette
 - Exercise source: https://github.com/claudiagoyette/dart450/tree/master/exercises/exercise7
 - Exercise website: https://claudiagoyette.github.io/dart450/exercises/exercise7/index.html
+
+## Jonathan Béliveau
+- Exercise source: https://github.com/jonathan234/dart450/tree/master/exercises/exercise7
+- Exercise website: https://jonathan234.github.io/dart450/exercises/exercise7/index.html

@@ -23,6 +23,10 @@ Exercises are graded as either
 - Exercise source: https://www.github.com/joanexampleperson/dart450/tree/master/exercises/exercise06/
 - Exercise webpage: https://joanexampleperson.github.io/dart450/exercises/exercise06/
 
+## Marc-Olivier Lamothe
+- Exercice source: https://github.com/marcolamothe/dart450/tree/master/exercices/exercice08
+- Exercice webpage: https://marcolamothe.github.io/dart450/exercices/exercice08/index.html
+
 ## Kathleen Capiral
 - Exercise source: https://github.com/kcapiral/dart450/tree/master/exercises/exercise08
 - Exercise webpage: https://kcapiral.github.io/dart450/exercises/exercise08/index.html

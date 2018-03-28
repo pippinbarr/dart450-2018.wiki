@@ -41,3 +41,7 @@ Exercises are graded as either
 ## Jeanne Garneau-Lévesque
 -  Exercise source: https://github.com/jgarneaulevesque/dart450/tree/master/exercises/exercise08
 - Exercise website: https://jgarneaulevesque.github.io/dart450/exercises/exercise08/question6/index.html
+
+## Jonathan Béliveau
+- Exercise source: https://github.com/jonathan234/dart450/tree/master/Exercises/exercise08
+- Exercise website: https://jonathan234.github.io/dart450/Exercises/exercise08/

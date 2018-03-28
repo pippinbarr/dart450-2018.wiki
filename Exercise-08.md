@@ -40,4 +40,4 @@ Exercises are graded as either
 - Exercise website: https://emilielbrunet.github.io/dart450/Exercises/exercise08/
 ## Jeanne Garneau-Lévesque
 -  Exercise source: https://github.com/jgarneaulevesque/dart450/tree/master/exercises/exercise08
-- Exercise website: https://jgarneaulevesque.github.io/dart450/exercises/exercise08
+- Exercise website: https://jgarneaulevesque.github.io/dart450/exercises/exercise08/question6/index.html

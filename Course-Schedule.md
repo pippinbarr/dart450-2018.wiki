@@ -254,7 +254,7 @@ Materialising design
 
 ---
 
-## Week 10 – Tuesday, 27 March 2018
+## ~Week 10 – Tuesday, 27 March 2018~
 
 #### Technical
 
@@ -274,7 +274,6 @@ Materialising design
 Algorithm culture, automated culture
 
 #### Technical
-* [tracking.js](https://trackingjs.com/)
 * Requests
 * [[Final Project]] support
 

@@ -1,17 +1,4 @@
-- ~~[#week-1--tuesday-9-january-2018](Week 01)~~
-- ~~[#week-2--tuesday-16-january-2018](Week 02)~~
-- ~~[#week-3--tuesday-23-january-2018](Week 03)~~
-- ~~[#week-4--tuesday-30-january-2018](Week 04)~~
-- ~~[#week-5--tuesday-6-february-2018](Week 05)~~
-- ~~[#week-6--tuesday-13-february-2018](Week 06)~~
-- ~~[#reading-week---monday-19-february---sunday-25-february-2018](Reading week)~~
-- ~~[#week-7--tuesday-27-february-2018](Week 07)~~
-- ~~[#week-8--tuesday-6-march-2018](Week 08)~~
-- ~~[#week-9--tuesday-13-march-2018](Week 09)~~
-- ~~[#week-10--tuesday-27-march-2018](Week 10)~~
-- [#week-11--tuesday-3-april-2018](Week 11)
-- [#week-12--tuesday-10-april-2018](Week 12)
-- [#week-13--tuesday-17-april-2018-make-up-class](Week 13)
+
 
 ## ~~Week 1 – Tuesday, 9 January 2018~~
 

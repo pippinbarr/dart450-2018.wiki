@@ -112,3 +112,7 @@ TBD.
 ### Jane Donne
 * **Repository folder:** http://www.github.com/janedonne/dart450/assignments/assignment02/
 * **Website:** http://janedonne.github.io/dart450/assignment02/
+
+### Marc-Olivier Lamothe
+* **Repository folder:** https://github.com/marcolamothe/dart450/tree/master/!final_project/complete
+* **Website:** https://marcolamothe.github.io/dart450/!final_project/complete/index.html

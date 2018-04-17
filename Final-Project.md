@@ -120,3 +120,7 @@ TBD.
 ### Jonathan Béliveau
 * **Repository folder:** http://www.github.com/jonathan234/dart450/tree/master/assignments/assignment02/
 * **Website:** http://jonathan234.github.io/dart450/assignments/assignment02/
+
+### Claudia Goyette
+* **Repository folder:** https://github.com/claudiagoyette/dart450/tree/master/exercises/final
+* **Website:** https://claudiagoyette.github.io/dart450/exercises/final/

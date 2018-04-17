@@ -2,7 +2,7 @@
 
 **Pitch presentation due**: Tuesday, 6 March 2018, in class  
 **Final presentation due**: Tuesday, 17 April 2018, in class  
-**Final project due**: Tuesday, 1 May 2018, on this page  
+**Final project due**: Sunday, 29 April 2018, on this page  
 **Grade:** This assignment is worth 50% of your final grade. 5% for the initial pitch and prototype and 45% for the final project itself (see the [Rubric](#rubric) for specific grading guidelines)
 
 ## Contents

@@ -301,13 +301,15 @@ Algorithm culture, automated culture
 
 ---
 
-## Week 13 – Tuesday, 17 April 2018 (Make up class)
-
+## ~~Week 13 – Tuesday, 17 April 2018 (Make up class)~~
 ## [[Final Project]] Presentation is due today
 
 #### Presentations
 * Students present their final projects
 * Class critique
+
+---
+
 
 ---
 

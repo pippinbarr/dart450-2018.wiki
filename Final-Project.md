@@ -118,5 +118,5 @@ TBD.
 * **Website:** https://marcolamothe.github.io/dart450/!final_project/complete/index.html
 
 ### Jonathan Béliveau
-* **Repository folder:** http://www.github.com/jonathan234/dart450/assignments/assignment02/
+* **Repository folder:** http://www.github.com/jonathan234/dart450/tree/master/assignments/assignment02/
 * **Website:** http://jonathan234.github.io/dart450/assignments/assignment02/

@@ -116,3 +116,7 @@ TBD.
 ### Marc-Olivier Lamothe
 * **Repository folder:** https://github.com/marcolamothe/dart450/tree/master/!final_project/complete
 * **Website:** https://marcolamothe.github.io/dart450/!final_project/complete/index.html
+
+### Jonathan Béliveau
+* **Repository folder:** http://www.github.com/jonathan234/dart450/assignments/assignment02/
+* **Website:** http://jonathan234.github.io/dart450/assignment02/

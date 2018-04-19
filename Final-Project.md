@@ -124,3 +124,7 @@ TBD.
 ### Claudia Goyette
 * **Repository folder:** https://github.com/claudiagoyette/dart450/tree/master/exercises/final
 * **Website:** https://claudiagoyette.github.io/dart450/exercises/final/
+
+### Jeanne Garneau-Lévesque
+* **Repository folder:** https://github.com/jgarneaulevesque/dart450/tree/master/exercises/Kawai-simulator
+* **Website:** https://jgarneaulevesque.github.io/dart450/exercises/Kawai-simulator/

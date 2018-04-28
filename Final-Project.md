@@ -132,3 +132,7 @@ TBD.
 ### Émilie Brunet
 * **Repository folder:** http://www.github.com/emilielbrunet/dart450/tree/master/Final
 * **Website:** http://emilielbrunet.github.io/dart450/Final/landing.html
+
+### Kevin Lam
+* **Repository folder:** https://github.com/kevglam/dart450/tree/master/exercises/final
+* **Website:** https://kevglam.github.io/dart450/exercises/final/

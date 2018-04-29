@@ -136,3 +136,7 @@ TBD.
 ### Kevin Lam
 * **Repository folder:** https://github.com/kevglam/dart450/tree/master/exercises/final
 * **Website:** https://kevglam.github.io/dart450/exercises/final/
+
+### Kathleen Capiral
+* **Repository folder:** https://github.com/kcapiral/dart450/tree/master/final
+* **Website:** https://kcapiral.github.io/dart450/final/

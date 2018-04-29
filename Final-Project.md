@@ -140,3 +140,7 @@ TBD.
 ### Kathleen Capiral
 * **Repository folder:** https://github.com/kcapiral/dart450/tree/master/final
 * **Website:** https://kcapiral.github.io/dart450/final/
+
+### Sevan Belleau
+* **Repository folder:** https://github.com/seva7/dart450/tree/master/exercises/FinalProject
+* **Website:** https://seva7.github.io/dart450/exercises/FinalProject/

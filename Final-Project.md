@@ -144,3 +144,7 @@ TBD.
 ### Sevan Belleau
 * **Repository folder:** https://github.com/seva7/dart450/tree/master/exercises/FinalProject
 * **Website:** https://seva7.github.io/dart450/exercises/FinalProject/
+
+### Emma Spellacy
+* ** Repository folder: ** https://github.com/espells/dart450/tree/master/finalproject
+* ** Website: ** https://espells.github.io/dart450/finalproject/

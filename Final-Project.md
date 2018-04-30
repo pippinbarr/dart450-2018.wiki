@@ -152,3 +152,7 @@ TBD.
 ### Gavin Park 
 * **Repository folder:** https://github.com/gavinpark/dart450/tree/master/gooey
 * **Website:** https://gavinpark.github.io/dart450/gooey/
+
+### Victor Le 
+* **Repository folder:** https://github.com/victordhb/dart450/tree/master/final
+* **Website:** https://victordhb.github.io/dart450/final/

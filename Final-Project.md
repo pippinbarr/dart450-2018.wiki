@@ -122,8 +122,8 @@ TBD.
 * **Website:** http://jonathan234.github.io/dart450/assignments/assignment02/
 
 ### Claudia Goyette
-* **Repository folder:** https://github.com/claudiagoyette/dart450/tree/master/exercises/final
-* **Website:** https://claudiagoyette.github.io/dart450/exercises/final/
+* **Repository folder:** https://github.com/claudiagoyette/dart450/tree/master/ClaudiaGoyetteFinal
+* **Website:** https://claudiagoyette.github.io/dart450/ClaudiaGoyetteFinal
 
 ### Jeanne Garneau-Lévesque
 * **Repository folder:** https://github.com/jgarneaulevesque/dart450/tree/master/exercises/Kawai-simulator
